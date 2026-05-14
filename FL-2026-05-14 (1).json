@@ -1,0 +1,5560 @@
+{
+  "boards": {
+    "80e46e72-b63e-4a16-8889-d8adfb053c26": {
+      "name": "FL"
+    }
+  },
+  "nodes": {
+    "80e46e72-b63e-4a16-8889-d8adfb053c26": {
+      "nodes": [
+        {
+          "id": "a14c670a-cce7-4e7c-81d3-d713de36f17e",
+          "type": "context_node",
+          "position": {
+            "x": -8734.425475730313,
+            "y": -11606.833072403499
+          },
+          "data": {}
+        },
+        {
+          "id": "9dd156b5-9d6a-4412-a003-ffa74d568b6b",
+          "type": "timeline",
+          "position": {
+            "x": -7959.783363252988,
+            "y": -11818.854362968324
+          },
+          "data": {},
+          "modifiedAt": "2026-05-14T02:49:53.898Z"
+        },
+        {
+          "id": "277aa55c-2a2d-464b-91eb-25917b65a524",
+          "type": "image",
+          "data": {
+            "url": "https://i.ibb.co/87MRc1f/image.png"
+          },
+          "parentId": "9dd156b5-9d6a-4412-a003-ffa74d568b6b"
+        },
+        {
+          "id": "1d5a92ac-38fe-453a-9635-0519d59b3cae",
+          "type": "sticky_note",
+          "data": {},
+          "parentId": "9dd156b5-9d6a-4412-a003-ffa74d568b6b",
+          "zIndex": 9999,
+          "modifiedAt": "2026-05-14T02:49:53.538Z"
+        },
+        {
+          "id": "d530bf12-9901-424f-b33c-97b83c75f4f0",
+          "type": "sticky_note",
+          "data": {},
+          "parentId": "9dd156b5-9d6a-4412-a003-ffa74d568b6b",
+          "zIndex": 9999,
+          "modifiedAt": "2026-05-14T02:49:53.539Z"
+        },
+        {
+          "id": "d8c0e30d-52a7-41f8-86a0-df5a9b5f8793",
+          "type": "slice_border",
+          "position": {
+            "x": 0,
+            "y": 0
+          },
+          "data": {
+            "type": "SLICE_BORDER",
+            "colId": "3ec59b75-4837-4b01-a928-773d285810a0",
+            "title": "Create Federation"
+          },
+          "parentId": "9dd156b5-9d6a-4412-a003-ffa74d568b6b",
+          "hidden": true,
+          "modifiedAt": "2026-05-13T07:44:34.914Z"
+        },
+        {
+          "id": "9ed09729-fb1b-498f-9203-7346bf05acf9",
+          "type": "sticky_note",
+          "data": {},
+          "parentId": "9dd156b5-9d6a-4412-a003-ffa74d568b6b",
+          "zIndex": 9999,
+          "modifiedAt": "2026-05-14T02:49:53.539Z"
+        },
+        {
+          "id": "956b839a-6e9f-483d-8df7-329fa9361164",
+          "type": "image",
+          "data": {
+            "url": "https://i.ibb.co/87MRc1f/image.png"
+          },
+          "parentId": "9dd156b5-9d6a-4412-a003-ffa74d568b6b"
+        },
+        {
+          "id": "ebad25ca-4977-453c-9e73-775d786febd7",
+          "type": "slice_border",
+          "position": {
+            "x": 0,
+            "y": 0
+          },
+          "data": {
+            "type": "SLICE_BORDER",
+            "colId": "332e662f-0680-4501-bf6c-e7b0fda54011",
+            "title": "Federation Overview"
+          },
+          "parentId": "9dd156b5-9d6a-4412-a003-ffa74d568b6b",
+          "hidden": true,
+          "modifiedAt": "2026-05-13T07:44:34.914Z"
+        },
+        {
+          "id": "90385f9a-efd7-4d90-aeb9-94dc77c02b40",
+          "type": "slice_border",
+          "position": {
+            "x": 0,
+            "y": 0
+          },
+          "data": {
+            "type": "SLICE_BORDER",
+            "colId": "10e085bc-410d-4abb-9366-3b3b090ea1ac",
+            "title": "Activate Federation"
+          },
+          "parentId": "9dd156b5-9d6a-4412-a003-ffa74d568b6b",
+          "hidden": true,
+          "modifiedAt": "2026-05-13T07:44:34.914Z"
+        },
+        {
+          "id": "ce4bfa4d-b05b-41f9-b886-a4c14ae204a1",
+          "type": "image",
+          "data": {
+            "url": "https://i.ibb.co/87MRc1f/image.png"
+          },
+          "parentId": "9dd156b5-9d6a-4412-a003-ffa74d568b6b"
+        },
+        {
+          "id": "d5fa6661-91f5-4171-86c0-3cfad01bcecf",
+          "type": "sticky_note",
+          "data": {},
+          "parentId": "9dd156b5-9d6a-4412-a003-ffa74d568b6b",
+          "zIndex": 9999,
+          "modifiedAt": "2026-05-14T02:49:53.540Z"
+        },
+        {
+          "id": "ae7d4815-f052-4745-a35e-5854ad5708bd",
+          "type": "sticky_note",
+          "data": {},
+          "parentId": "9dd156b5-9d6a-4412-a003-ffa74d568b6b",
+          "zIndex": 9999,
+          "modifiedAt": "2026-05-14T02:49:53.540Z"
+        },
+        {
+          "id": "71b608d4-0390-4d62-bd4d-ae376213b6b5",
+          "type": "sticky_note",
+          "data": {},
+          "parentId": "9dd156b5-9d6a-4412-a003-ffa74d568b6b",
+          "zIndex": 9999,
+          "modifiedAt": "2026-05-14T02:49:53.541Z"
+        },
+        {
+          "id": "9067cb44-ee71-4498-b7e1-37538dae233f",
+          "type": "image",
+          "data": {
+            "url": "https://i.ibb.co/87MRc1f/image.png"
+          },
+          "parentId": "9dd156b5-9d6a-4412-a003-ffa74d568b6b"
+        },
+        {
+          "id": "63d030e6-1321-43c2-84d4-72a557e193f5",
+          "type": "slice_border",
+          "position": {
+            "x": 0,
+            "y": 0
+          },
+          "data": {
+            "type": "SLICE_BORDER",
+            "colId": "f143e6ed-557d-42e1-9ff8-17f42b7badde",
+            "title": "Suspend Federation"
+          },
+          "parentId": "9dd156b5-9d6a-4412-a003-ffa74d568b6b",
+          "hidden": true,
+          "modifiedAt": "2026-05-13T07:44:34.914Z"
+        },
+        {
+          "id": "8155bf2a-168a-4507-b841-43c8244ead50",
+          "type": "sticky_note",
+          "data": {},
+          "parentId": "9dd156b5-9d6a-4412-a003-ffa74d568b6b",
+          "zIndex": 9999,
+          "modifiedAt": "2026-05-14T02:49:53.541Z"
+        },
+        {
+          "id": "2e40f98a-ed64-4ea2-9b07-e1e6e98d585a",
+          "type": "slice_border",
+          "position": {
+            "x": 0,
+            "y": 0
+          },
+          "data": {
+            "type": "SLICE_BORDER",
+            "colId": "fb6ea317-27c3-4996-ad58-569479f94680",
+            "title": "Register Organization"
+          },
+          "parentId": "9dd156b5-9d6a-4412-a003-ffa74d568b6b",
+          "hidden": true,
+          "modifiedAt": "2026-05-13T07:44:34.914Z"
+        },
+        {
+          "id": "1cf5ed3f-1830-4c6d-aed5-238dc5177c34",
+          "type": "image",
+          "data": {
+            "url": "https://i.ibb.co/87MRc1f/image.png"
+          },
+          "parentId": "9dd156b5-9d6a-4412-a003-ffa74d568b6b"
+        },
+        {
+          "id": "a87dde6c-0a64-4560-8a59-587cf9025336",
+          "type": "sticky_note",
+          "data": {},
+          "parentId": "9dd156b5-9d6a-4412-a003-ffa74d568b6b",
+          "zIndex": 9999,
+          "modifiedAt": "2026-05-14T02:49:53.541Z"
+        },
+        {
+          "id": "cdf9d15c-4eec-48d3-90d6-d150a6d36174",
+          "type": "sticky_note",
+          "data": {},
+          "parentId": "9dd156b5-9d6a-4412-a003-ffa74d568b6b",
+          "zIndex": 9999,
+          "modifiedAt": "2026-05-14T02:49:53.542Z"
+        },
+        {
+          "id": "e2b61e3a-c04f-441c-9b82-24b3af3d430d",
+          "type": "sticky_note",
+          "data": {},
+          "parentId": "9dd156b5-9d6a-4412-a003-ffa74d568b6b",
+          "zIndex": 9999,
+          "modifiedAt": "2026-05-14T02:49:53.542Z"
+        },
+        {
+          "id": "3d66e3ee-d0d5-4eb3-b06e-5f1b07ce5253",
+          "type": "slice_border",
+          "position": {
+            "x": 0,
+            "y": 0
+          },
+          "data": {
+            "type": "SLICE_BORDER",
+            "colId": "25b5d202-49f5-4c94-994f-d3a0ccaa805b",
+            "title": "Organization Overvieww"
+          },
+          "parentId": "9dd156b5-9d6a-4412-a003-ffa74d568b6b",
+          "hidden": true,
+          "modifiedAt": "2026-05-13T08:49:24.811Z"
+        },
+        {
+          "id": "5348ae61-51e5-4cb9-ba43-275e53a1161c",
+          "type": "image",
+          "data": {
+            "url": "https://i.ibb.co/87MRc1f/image.png"
+          },
+          "parentId": "9dd156b5-9d6a-4412-a003-ffa74d568b6b"
+        },
+        {
+          "id": "922d0ce6-af30-49d6-b4ba-5ce73953ed41",
+          "type": "image",
+          "data": {
+            "url": "https://i.ibb.co/87MRc1f/image.png"
+          },
+          "parentId": "9dd156b5-9d6a-4412-a003-ffa74d568b6b"
+        },
+        {
+          "id": "784e4666-f7a3-4545-8f36-7c7d80bada59",
+          "type": "sticky_note",
+          "data": {},
+          "parentId": "9dd156b5-9d6a-4412-a003-ffa74d568b6b",
+          "zIndex": 9999,
+          "modifiedAt": "2026-05-14T02:49:53.543Z"
+        },
+        {
+          "id": "0af18b77-ce77-43e7-b376-ef0c2395045a",
+          "type": "sticky_note",
+          "data": {},
+          "parentId": "9dd156b5-9d6a-4412-a003-ffa74d568b6b",
+          "zIndex": 9999,
+          "modifiedAt": "2026-05-14T02:49:53.543Z"
+        },
+        {
+          "id": "414c2f18-65c5-42eb-b39e-38b36fb64999",
+          "type": "slice_border",
+          "position": {
+            "x": 0,
+            "y": 0
+          },
+          "data": {
+            "type": "SLICE_BORDER",
+            "colId": "b1b82bf6-8cd6-4aca-9a3b-ff69bac4fa88",
+            "title": "Verify Organization Identity"
+          },
+          "parentId": "9dd156b5-9d6a-4412-a003-ffa74d568b6b",
+          "hidden": true,
+          "modifiedAt": "2026-05-13T08:49:24.811Z"
+        },
+        {
+          "id": "bc692409-f48e-4b11-b2e1-4db0bbba484c",
+          "type": "image",
+          "data": {
+            "url": "https://i.ibb.co/87MRc1f/image.png"
+          },
+          "parentId": "9dd156b5-9d6a-4412-a003-ffa74d568b6b"
+        },
+        {
+          "id": "1c8f1b94-4a20-4b59-8b8b-4549a43ac67d",
+          "type": "slice_border",
+          "position": {
+            "x": 0,
+            "y": 0
+          },
+          "data": {
+            "type": "SLICE_BORDER",
+            "colId": "ab29d2df-6f21-470f-92da-55526de08fcf",
+            "title": "Invite Organization"
+          },
+          "parentId": "9dd156b5-9d6a-4412-a003-ffa74d568b6b",
+          "hidden": true,
+          "modifiedAt": "2026-05-13T08:49:24.811Z"
+        },
+        {
+          "id": "d210a12c-aa19-4e2c-aa12-c6bcd49ec4fc",
+          "type": "sticky_note",
+          "data": {},
+          "parentId": "9dd156b5-9d6a-4412-a003-ffa74d568b6b",
+          "zIndex": 9999,
+          "modifiedAt": "2026-05-14T02:49:53.544Z"
+        },
+        {
+          "id": "4f4f7e7f-8d60-404f-b7a4-51573d816dfa",
+          "type": "sticky_note",
+          "data": {},
+          "parentId": "9dd156b5-9d6a-4412-a003-ffa74d568b6b",
+          "zIndex": 9999,
+          "modifiedAt": "2026-05-14T02:49:53.544Z"
+        },
+        {
+          "id": "94693f30-6ffe-4e2c-b297-e6b561440de5",
+          "type": "image",
+          "data": {
+            "url": "https://i.ibb.co/87MRc1f/image.png"
+          },
+          "parentId": "9dd156b5-9d6a-4412-a003-ffa74d568b6b"
+        },
+        {
+          "id": "edd03ad2-6269-4844-9ec4-834498493fda",
+          "type": "sticky_note",
+          "data": {},
+          "parentId": "9dd156b5-9d6a-4412-a003-ffa74d568b6b",
+          "zIndex": 9999,
+          "modifiedAt": "2026-05-14T02:49:53.545Z"
+        },
+        {
+          "id": "200a10f0-81db-4e6c-a165-8559d8edd489",
+          "type": "slice_border",
+          "position": {
+            "x": 0,
+            "y": 0
+          },
+          "data": {
+            "type": "SLICE_BORDER",
+            "colId": "93d94916-692d-438f-b122-ed3aaf47e70d",
+            "title": "Membership Overview"
+          },
+          "parentId": "9dd156b5-9d6a-4412-a003-ffa74d568b6b",
+          "hidden": true,
+          "modifiedAt": "2026-05-13T08:49:24.811Z"
+        },
+        {
+          "id": "d734ca91-5d15-4fee-b991-09fe7506ce05",
+          "type": "image",
+          "data": {
+            "url": "https://i.ibb.co/87MRc1f/image.png"
+          },
+          "parentId": "9dd156b5-9d6a-4412-a003-ffa74d568b6b"
+        },
+        {
+          "id": "72830eb1-1d31-4c8d-be58-f4f9e0bf79ac",
+          "type": "slice_border",
+          "position": {
+            "x": 0,
+            "y": 0
+          },
+          "data": {
+            "type": "SLICE_BORDER",
+            "colId": "05e9e009-2990-4076-b057-8059945cf83a",
+            "title": "Approve Membership"
+          },
+          "parentId": "9dd156b5-9d6a-4412-a003-ffa74d568b6b",
+          "hidden": true,
+          "modifiedAt": "2026-05-13T08:49:24.811Z"
+        },
+        {
+          "id": "fb00644a-ab14-4386-aba8-38210fd9ce15",
+          "type": "sticky_note",
+          "data": {},
+          "parentId": "9dd156b5-9d6a-4412-a003-ffa74d568b6b",
+          "zIndex": 9999,
+          "modifiedAt": "2026-05-14T02:49:53.545Z"
+        },
+        {
+          "id": "9844b9cd-9d8e-40cb-b7da-5686fc0d14be",
+          "type": "sticky_note",
+          "data": {},
+          "parentId": "9dd156b5-9d6a-4412-a003-ffa74d568b6b",
+          "zIndex": 9999,
+          "modifiedAt": "2026-05-14T02:49:53.545Z"
+        },
+        {
+          "id": "b069620c-f7e2-457d-a59a-af920db15e98",
+          "type": "slice_border",
+          "position": {
+            "x": 0,
+            "y": 0
+          },
+          "data": {
+            "type": "SLICE_BORDER",
+            "colId": "370925c9-0819-4f59-9bd7-815c3ce54d1c",
+            "title": "Suspend Membership"
+          },
+          "parentId": "9dd156b5-9d6a-4412-a003-ffa74d568b6b",
+          "hidden": true,
+          "modifiedAt": "2026-05-13T08:49:24.811Z"
+        },
+        {
+          "id": "6032099f-ac00-4500-822b-7b602a64f6a5",
+          "type": "image",
+          "data": {
+            "url": "https://i.ibb.co/87MRc1f/image.png"
+          },
+          "parentId": "9dd156b5-9d6a-4412-a003-ffa74d568b6b"
+        },
+        {
+          "id": "4edfbae5-fc3b-4c41-8da9-4b7e1743e7ac",
+          "type": "sticky_note",
+          "data": {},
+          "parentId": "9dd156b5-9d6a-4412-a003-ffa74d568b6b",
+          "zIndex": 9999,
+          "modifiedAt": "2026-05-14T02:49:53.546Z"
+        },
+        {
+          "id": "34a3787f-5e00-49d5-b274-23295fb86686",
+          "type": "sticky_note",
+          "data": {},
+          "parentId": "9dd156b5-9d6a-4412-a003-ffa74d568b6b",
+          "zIndex": 9999,
+          "modifiedAt": "2026-05-14T02:49:53.546Z"
+        },
+        {
+          "id": "b1a51d8f-b476-4ec3-84d4-492d9e6542b9",
+          "type": "slice_border",
+          "position": {
+            "x": 0,
+            "y": 0
+          },
+          "data": {
+            "type": "SLICE_BORDER",
+            "colId": "a025dd4b-5df2-401c-9f01-73ef4fb72b7f",
+            "title": "Activate Membership"
+          },
+          "parentId": "9dd156b5-9d6a-4412-a003-ffa74d568b6b",
+          "hidden": true,
+          "modifiedAt": "2026-05-13T08:49:24.811Z"
+        },
+        {
+          "id": "ba7f096b-ff89-4610-b57e-1ca6bbc032c8",
+          "type": "image",
+          "data": {
+            "url": "https://i.ibb.co/87MRc1f/image.png"
+          },
+          "parentId": "9dd156b5-9d6a-4412-a003-ffa74d568b6b"
+        },
+        {
+          "id": "244d248c-9479-4b30-9ee6-f0e314da9c05",
+          "type": "sticky_note",
+          "data": {},
+          "parentId": "9dd156b5-9d6a-4412-a003-ffa74d568b6b",
+          "zIndex": 9999,
+          "modifiedAt": "2026-05-14T02:49:53.547Z"
+        },
+        {
+          "id": "a6d1693b-7784-4dfa-8aa1-e730bd044ee0",
+          "type": "sticky_note",
+          "data": {},
+          "parentId": "9dd156b5-9d6a-4412-a003-ffa74d568b6b",
+          "zIndex": 9999,
+          "modifiedAt": "2026-05-14T02:49:53.547Z"
+        },
+        {
+          "id": "c2aa5819-b288-48b6-9b18-de71f3e691d3",
+          "type": "slice_border",
+          "position": {
+            "x": 0,
+            "y": 0
+          },
+          "data": {
+            "type": "SLICE_BORDER",
+            "colId": "17838863-9c39-4af9-a171-b74b86d758b5",
+            "title": "Register Node"
+          },
+          "parentId": "9dd156b5-9d6a-4412-a003-ffa74d568b6b",
+          "hidden": true,
+          "modifiedAt": "2026-05-13T08:49:24.811Z"
+        },
+        {
+          "id": "53f302a5-804c-4675-bc56-27b83edfc484",
+          "type": "image",
+          "data": {
+            "url": "https://i.ibb.co/87MRc1f/image.png"
+          },
+          "parentId": "9dd156b5-9d6a-4412-a003-ffa74d568b6b"
+        },
+        {
+          "id": "9c206ee6-e35c-4f6c-b5eb-0f2dab209284",
+          "type": "sticky_note",
+          "data": {},
+          "parentId": "9dd156b5-9d6a-4412-a003-ffa74d568b6b",
+          "zIndex": 9999,
+          "modifiedAt": "2026-05-14T03:24:14.062Z"
+        },
+        {
+          "id": "d75601f4-4621-4996-9bb8-e7a2fe5b0bb5",
+          "type": "sticky_note",
+          "data": {},
+          "parentId": "9dd156b5-9d6a-4412-a003-ffa74d568b6b",
+          "zIndex": 9999,
+          "modifiedAt": "2026-05-14T03:24:25.864Z"
+        },
+        {
+          "id": "ecdb049c-1c4d-41d8-a8fb-3e24ef90fa0e",
+          "type": "image",
+          "data": {
+            "url": "https://i.ibb.co/87MRc1f/image.png"
+          },
+          "parentId": "9dd156b5-9d6a-4412-a003-ffa74d568b6b"
+        },
+        {
+          "id": "5648b892-1769-4290-bfd8-6fda31326843",
+          "type": "sticky_note",
+          "data": {},
+          "parentId": "9dd156b5-9d6a-4412-a003-ffa74d568b6b",
+          "zIndex": 9999,
+          "modifiedAt": "2026-05-14T03:24:38.692Z"
+        },
+        {
+          "id": "468589de-71b0-4cbd-ba96-3756bfb1d501",
+          "type": "slice_border",
+          "position": {
+            "x": 0,
+            "y": 0
+          },
+          "data": {
+            "type": "SLICE_BORDER",
+            "colId": "7c5e6e37-0d8d-4dc4-b891-c21ef6779fdb",
+            "title": "Node Overview"
+          },
+          "parentId": "9dd156b5-9d6a-4412-a003-ffa74d568b6b",
+          "hidden": true,
+          "modifiedAt": "2026-05-13T08:49:24.811Z"
+        },
+        {
+          "id": "294a32f8-c32d-4993-87c9-82e19bce9b20",
+          "type": "slice_border",
+          "position": {
+            "x": 0,
+            "y": 0
+          },
+          "data": {
+            "type": "SLICE_BORDER",
+            "colId": "2ba49fe7-52b8-4700-993e-ed6b150ba1f5",
+            "title": "Verify Node"
+          },
+          "parentId": "9dd156b5-9d6a-4412-a003-ffa74d568b6b",
+          "hidden": true,
+          "modifiedAt": "2026-05-13T08:49:24.811Z"
+        },
+        {
+          "id": "613adce8-1146-4fd1-85bd-d0745f71c53c",
+          "type": "image",
+          "data": {
+            "url": "https://i.ibb.co/87MRc1f/image.png"
+          },
+          "parentId": "9dd156b5-9d6a-4412-a003-ffa74d568b6b"
+        },
+        {
+          "id": "cf308497-5959-4d0d-bfb2-2f6f8c23b1a0",
+          "type": "sticky_note",
+          "data": {},
+          "parentId": "9dd156b5-9d6a-4412-a003-ffa74d568b6b",
+          "zIndex": 9999,
+          "modifiedAt": "2026-05-14T03:22:46.386Z"
+        },
+        {
+          "id": "1f922d65-a85d-4579-a736-a53bca644fa2",
+          "type": "sticky_note",
+          "data": {},
+          "parentId": "9dd156b5-9d6a-4412-a003-ffa74d568b6b",
+          "zIndex": 9999,
+          "modifiedAt": "2026-05-14T03:25:02.707Z"
+        },
+        {
+          "id": "e27f75ba-5a14-4a5c-bae4-2656de50f786",
+          "type": "spec_node",
+          "data": {},
+          "parentId": "9dd156b5-9d6a-4412-a003-ffa74d568b6b",
+          "modifiedAt": "2026-05-14T02:49:53.551Z"
+        }
+      ],
+      "edges": [
+        {
+          "id": "83c7a6ef-fff4-43d7-b352-29a9978e75c6",
+          "source": "a14c670a-cce7-4e7c-81d3-d713de36f17e",
+          "target": "9dd156b5-9d6a-4412-a003-ffa74d568b6b",
+          "sourceHandle": "source-right",
+          "targetHandle": "target-left",
+          "type": "default",
+          "style": {
+            "strokeWidth": 4,
+            "stroke": "#475569",
+            "opacity": 1
+          },
+          "markerEnd": {
+            "type": "arrowclosed",
+            "color": "#475569",
+            "width": 20,
+            "height": 20
+          },
+          "animated": true,
+          "selected": false
+        },
+        {
+          "id": "a635274f-88c2-49d6-92ed-149696798e0a",
+          "source": "a14c670a-cce7-4e7c-81d3-d713de36f17e",
+          "target": "9dd156b5-9d6a-4412-a003-ffa74d568b6b",
+          "sourceHandle": "source-right",
+          "targetHandle": "target-left",
+          "type": "default",
+          "style": {
+            "strokeWidth": 4,
+            "stroke": "#475569",
+            "opacity": 1
+          },
+          "markerEnd": {
+            "type": "arrowclosed",
+            "color": "#475569",
+            "width": 20,
+            "height": 20
+          },
+          "animated": true,
+          "selected": false
+        },
+        {
+          "id": "469fee6e-1f03-48b0-a4d1-255f92896558",
+          "source": "277aa55c-2a2d-464b-91eb-25917b65a524",
+          "target": "1d5a92ac-38fe-453a-9635-0519d59b3cae",
+          "sourceHandle": "source-bottom",
+          "targetHandle": "target-top",
+          "type": "default",
+          "animated": true,
+          "style": {
+            "stroke": "#000000",
+            "strokeWidth": 4,
+            "startStrokeCap": "none",
+            "endStrokeCap": "arrow",
+            "strokeStyle": "normal",
+            "strokeColor": "#000000",
+            "opacity": 1
+          },
+          "markerEnd": {
+            "type": "arrowclosed"
+          },
+          "zIndex": 500,
+          "data": {},
+          "selected": false
+        },
+        {
+          "id": "859a612b-a9e6-4b4c-abe3-57e28af6531d",
+          "source": "1d5a92ac-38fe-453a-9635-0519d59b3cae",
+          "target": "d530bf12-9901-424f-b33c-97b83c75f4f0",
+          "sourceHandle": "source-bottom",
+          "targetHandle": "target-top",
+          "type": "default",
+          "animated": true,
+          "style": {
+            "stroke": "#7291aa",
+            "strokeWidth": 4,
+            "startStrokeCap": "none",
+            "endStrokeCap": "arrow",
+            "strokeStyle": "normal",
+            "strokeColor": "#000000",
+            "opacity": 1
+          },
+          "markerEnd": {
+            "type": "arrowclosed"
+          },
+          "zIndex": 500,
+          "data": {},
+          "selected": false
+        },
+        {
+          "id": "b356c39e-11da-416c-829c-845a23fadefa",
+          "source": "d530bf12-9901-424f-b33c-97b83c75f4f0",
+          "target": "9ed09729-fb1b-498f-9203-7346bf05acf9",
+          "sourceHandle": "source-top",
+          "targetHandle": "target-bottom",
+          "type": "default",
+          "animated": true,
+          "style": {
+            "stroke": "#e08b3a",
+            "strokeWidth": 4,
+            "startStrokeCap": "none",
+            "endStrokeCap": "arrow",
+            "strokeStyle": "normal",
+            "strokeColor": "#000000",
+            "opacity": 1
+          },
+          "markerEnd": {
+            "type": "arrowclosed"
+          },
+          "zIndex": 500,
+          "data": {},
+          "selected": false
+        },
+        {
+          "id": "82add5d7-bde7-4531-921d-530183fb97fb",
+          "source": "9ed09729-fb1b-498f-9203-7346bf05acf9",
+          "target": "956b839a-6e9f-483d-8df7-329fa9361164",
+          "sourceHandle": "source-top",
+          "targetHandle": "target-bottom",
+          "type": "default",
+          "animated": true,
+          "style": {
+            "stroke": "#7fa94d",
+            "strokeWidth": 4,
+            "startStrokeCap": "none",
+            "endStrokeCap": "arrow",
+            "strokeStyle": "normal",
+            "strokeColor": "#000000",
+            "opacity": 1
+          },
+          "markerEnd": {
+            "type": "arrowclosed"
+          },
+          "zIndex": 500,
+          "data": {},
+          "selected": false
+        },
+        {
+          "id": "19238731-b617-4e43-971a-218b61029260",
+          "source": "ce4bfa4d-b05b-41f9-b886-a4c14ae204a1",
+          "target": "d5fa6661-91f5-4171-86c0-3cfad01bcecf",
+          "sourceHandle": "source-bottom",
+          "targetHandle": "target-top",
+          "type": "default",
+          "animated": true,
+          "style": {
+            "stroke": "#000000",
+            "strokeWidth": 4,
+            "startStrokeCap": "none",
+            "endStrokeCap": "arrow",
+            "strokeStyle": "normal",
+            "strokeColor": "#000000",
+            "opacity": 1
+          },
+          "markerEnd": {
+            "type": "arrowclosed"
+          },
+          "zIndex": 500,
+          "data": {},
+          "selected": false
+        },
+        {
+          "id": "d3aabae7-b16f-4ac4-9a8c-e00ec6fa452c",
+          "source": "d5fa6661-91f5-4171-86c0-3cfad01bcecf",
+          "target": "ae7d4815-f052-4745-a35e-5854ad5708bd",
+          "sourceHandle": "source-bottom",
+          "targetHandle": "target-top",
+          "type": "default",
+          "animated": true,
+          "style": {
+            "stroke": "#7291aa",
+            "strokeWidth": 4,
+            "startStrokeCap": "none",
+            "endStrokeCap": "arrow",
+            "strokeStyle": "normal",
+            "strokeColor": "#000000",
+            "opacity": 1
+          },
+          "markerEnd": {
+            "type": "arrowclosed"
+          },
+          "zIndex": 500,
+          "data": {},
+          "selected": false
+        },
+        {
+          "id": "1b0edffe-a526-4d2b-968c-56c362dcb789",
+          "source": "ae7d4815-f052-4745-a35e-5854ad5708bd",
+          "target": "9ed09729-fb1b-498f-9203-7346bf05acf9",
+          "sourceHandle": "source-top",
+          "targetHandle": "target-bottom",
+          "type": "default",
+          "animated": true,
+          "style": {
+            "stroke": "#e08b3a",
+            "strokeWidth": 4,
+            "startStrokeCap": "none",
+            "endStrokeCap": "arrow",
+            "strokeStyle": "normal",
+            "strokeColor": "#000000",
+            "opacity": 1
+          },
+          "markerEnd": {
+            "type": "arrowclosed"
+          },
+          "zIndex": 500,
+          "data": {},
+          "selected": false
+        },
+        {
+          "id": "8d79a22f-f083-4237-8c72-4d551302c8ff",
+          "source": "9067cb44-ee71-4498-b7e1-37538dae233f",
+          "target": "71b608d4-0390-4d62-bd4d-ae376213b6b5",
+          "sourceHandle": "source-bottom",
+          "targetHandle": "target-top",
+          "type": "default",
+          "animated": true,
+          "style": {
+            "stroke": "#000000",
+            "strokeWidth": 4,
+            "startStrokeCap": "none",
+            "endStrokeCap": "arrow",
+            "strokeStyle": "normal",
+            "strokeColor": "#000000",
+            "opacity": 1
+          },
+          "markerEnd": {
+            "type": "arrowclosed"
+          },
+          "zIndex": 500,
+          "data": {},
+          "selected": false
+        },
+        {
+          "id": "0412bb02-32d4-4244-bbfa-0ac3be700d42",
+          "source": "71b608d4-0390-4d62-bd4d-ae376213b6b5",
+          "target": "8155bf2a-168a-4507-b841-43c8244ead50",
+          "sourceHandle": "source-bottom",
+          "targetHandle": "target-top",
+          "type": "default",
+          "animated": true,
+          "style": {
+            "stroke": "#7291aa",
+            "strokeWidth": 4,
+            "startStrokeCap": "none",
+            "endStrokeCap": "arrow",
+            "strokeStyle": "normal",
+            "strokeColor": "#000000",
+            "opacity": 1
+          },
+          "markerEnd": {
+            "type": "arrowclosed"
+          },
+          "zIndex": 500,
+          "data": {},
+          "selected": false
+        },
+        {
+          "id": "3c89d0cb-447e-4df0-8d1f-dabf3479cc1b",
+          "source": "8155bf2a-168a-4507-b841-43c8244ead50",
+          "target": "9ed09729-fb1b-498f-9203-7346bf05acf9",
+          "sourceHandle": "source-top",
+          "targetHandle": "target-bottom",
+          "type": "default",
+          "animated": true,
+          "style": {
+            "stroke": "#e08b3a",
+            "strokeWidth": 4,
+            "startStrokeCap": "none",
+            "endStrokeCap": "arrow",
+            "strokeStyle": "normal",
+            "strokeColor": "#000000",
+            "opacity": 1
+          },
+          "markerEnd": {
+            "type": "arrowclosed"
+          },
+          "zIndex": 500,
+          "data": {},
+          "selected": false
+        },
+        {
+          "id": "5634b9af-b74a-48ca-bab7-b74c2ab375cc",
+          "source": "1cf5ed3f-1830-4c6d-aed5-238dc5177c34",
+          "target": "a87dde6c-0a64-4560-8a59-587cf9025336",
+          "sourceHandle": "source-bottom",
+          "targetHandle": "target-top",
+          "type": "default",
+          "animated": true,
+          "style": {
+            "stroke": "#000000",
+            "strokeWidth": 4,
+            "startStrokeCap": "none",
+            "endStrokeCap": "arrow",
+            "strokeStyle": "normal",
+            "strokeColor": "#000000",
+            "opacity": 1
+          },
+          "markerEnd": {
+            "type": "arrowclosed"
+          },
+          "zIndex": 500,
+          "data": {},
+          "selected": false
+        },
+        {
+          "id": "a67af174-e61d-4111-90be-96b96072ad59",
+          "source": "a87dde6c-0a64-4560-8a59-587cf9025336",
+          "target": "cdf9d15c-4eec-48d3-90d6-d150a6d36174",
+          "sourceHandle": "source-bottom",
+          "targetHandle": "target-top",
+          "type": "default",
+          "animated": true,
+          "style": {
+            "stroke": "#7291aa",
+            "strokeWidth": 4,
+            "startStrokeCap": "none",
+            "endStrokeCap": "arrow",
+            "strokeStyle": "normal",
+            "strokeColor": "#000000",
+            "opacity": 1
+          },
+          "markerEnd": {
+            "type": "arrowclosed"
+          },
+          "zIndex": 500,
+          "data": {},
+          "selected": false
+        },
+        {
+          "id": "2c4147b8-50b1-4b85-af2d-55c61a411735",
+          "source": "cdf9d15c-4eec-48d3-90d6-d150a6d36174",
+          "target": "e2b61e3a-c04f-441c-9b82-24b3af3d430d",
+          "sourceHandle": "source-top",
+          "targetHandle": "target-bottom",
+          "type": "default",
+          "animated": true,
+          "style": {
+            "stroke": "#e08b3a",
+            "strokeWidth": 4,
+            "startStrokeCap": "none",
+            "endStrokeCap": "arrow",
+            "strokeStyle": "normal",
+            "strokeColor": "#000000",
+            "opacity": 1
+          },
+          "markerEnd": {
+            "type": "arrowclosed"
+          },
+          "zIndex": 500,
+          "data": {},
+          "selected": false
+        },
+        {
+          "id": "174d6dee-a261-48a5-8314-9f973a199f7a",
+          "source": "e2b61e3a-c04f-441c-9b82-24b3af3d430d",
+          "target": "5348ae61-51e5-4cb9-ba43-275e53a1161c",
+          "sourceHandle": "source-top",
+          "targetHandle": "target-bottom",
+          "type": "default",
+          "animated": true,
+          "style": {
+            "stroke": "#7fa94d",
+            "strokeWidth": 4,
+            "startStrokeCap": "none",
+            "endStrokeCap": "arrow",
+            "strokeStyle": "normal",
+            "strokeColor": "#000000",
+            "opacity": 1
+          },
+          "markerEnd": {
+            "type": "arrowclosed"
+          },
+          "zIndex": 500,
+          "data": {},
+          "selected": false
+        },
+        {
+          "id": "c78a1add-c30a-4f2f-b75c-99c2325d3867",
+          "source": "e2b61e3a-c04f-441c-9b82-24b3af3d430d",
+          "target": "922d0ce6-af30-49d6-b4ba-5ce73953ed41",
+          "sourceHandle": "source-top",
+          "targetHandle": "target-bottom",
+          "type": "default",
+          "animated": true,
+          "style": {
+            "stroke": "#7fa94d",
+            "strokeWidth": 4,
+            "startStrokeCap": "none",
+            "endStrokeCap": "arrow",
+            "strokeStyle": "normal",
+            "strokeColor": "#000000",
+            "opacity": 1
+          },
+          "markerEnd": {
+            "type": "arrowclosed"
+          },
+          "zIndex": 500,
+          "data": {},
+          "selected": false
+        },
+        {
+          "id": "fd2bb07d-2bb0-41e5-9908-6ab69d1a7720",
+          "source": "922d0ce6-af30-49d6-b4ba-5ce73953ed41",
+          "target": "784e4666-f7a3-4545-8f36-7c7d80bada59",
+          "sourceHandle": "source-bottom",
+          "targetHandle": "target-top",
+          "type": "default",
+          "animated": true,
+          "style": {
+            "stroke": "#000000",
+            "strokeWidth": 4,
+            "startStrokeCap": "none",
+            "endStrokeCap": "arrow",
+            "strokeStyle": "normal",
+            "strokeColor": "#000000",
+            "opacity": 1
+          },
+          "markerEnd": {
+            "type": "arrowclosed"
+          },
+          "zIndex": 500,
+          "data": {},
+          "selected": false
+        },
+        {
+          "id": "9567573d-ef20-45a9-ae2e-5db12d184d48",
+          "source": "784e4666-f7a3-4545-8f36-7c7d80bada59",
+          "target": "0af18b77-ce77-43e7-b376-ef0c2395045a",
+          "sourceHandle": "source-bottom",
+          "targetHandle": "target-top",
+          "type": "default",
+          "animated": true,
+          "style": {
+            "stroke": "#7291aa",
+            "strokeWidth": 4,
+            "startStrokeCap": "none",
+            "endStrokeCap": "arrow",
+            "strokeStyle": "normal",
+            "strokeColor": "#000000",
+            "opacity": 1
+          },
+          "markerEnd": {
+            "type": "arrowclosed"
+          },
+          "zIndex": 500,
+          "data": {},
+          "selected": false
+        },
+        {
+          "id": "e842a44a-ed38-4257-adde-06d0b5c803aa",
+          "source": "0af18b77-ce77-43e7-b376-ef0c2395045a",
+          "target": "e2b61e3a-c04f-441c-9b82-24b3af3d430d",
+          "sourceHandle": "source-top",
+          "targetHandle": "target-bottom",
+          "type": "default",
+          "animated": true,
+          "style": {
+            "stroke": "#e08b3a",
+            "strokeWidth": 4,
+            "startStrokeCap": "none",
+            "endStrokeCap": "arrow",
+            "strokeStyle": "normal",
+            "strokeColor": "#000000",
+            "opacity": 1
+          },
+          "markerEnd": {
+            "type": "arrowclosed"
+          },
+          "zIndex": 500,
+          "data": {},
+          "selected": false
+        },
+        {
+          "id": "8e9e116a-b5f9-402b-bf55-a533e81ede94",
+          "source": "bc692409-f48e-4b11-b2e1-4db0bbba484c",
+          "target": "d210a12c-aa19-4e2c-aa12-c6bcd49ec4fc",
+          "sourceHandle": "source-bottom",
+          "targetHandle": "target-top",
+          "type": "default",
+          "animated": true,
+          "style": {
+            "stroke": "#000000",
+            "strokeWidth": 4,
+            "startStrokeCap": "none",
+            "endStrokeCap": "arrow",
+            "strokeStyle": "normal",
+            "strokeColor": "#000000",
+            "opacity": 1
+          },
+          "markerEnd": {
+            "type": "arrowclosed"
+          },
+          "zIndex": 500,
+          "data": {},
+          "selected": false
+        },
+        {
+          "id": "de511b7a-49f7-4765-859b-90a4e9441f83",
+          "source": "d210a12c-aa19-4e2c-aa12-c6bcd49ec4fc",
+          "target": "4f4f7e7f-8d60-404f-b7a4-51573d816dfa",
+          "sourceHandle": "source-bottom",
+          "targetHandle": "target-top",
+          "type": "default",
+          "animated": true,
+          "style": {
+            "stroke": "#7291aa",
+            "strokeWidth": 4,
+            "startStrokeCap": "none",
+            "endStrokeCap": "arrow",
+            "strokeStyle": "normal",
+            "strokeColor": "#000000",
+            "opacity": 1
+          },
+          "markerEnd": {
+            "type": "arrowclosed"
+          },
+          "zIndex": 500,
+          "data": {},
+          "selected": false
+        },
+        {
+          "id": "8d1ff02c-8757-4357-a1a6-852f3bacde33",
+          "source": "edd03ad2-6269-4844-9ec4-834498493fda",
+          "target": "94693f30-6ffe-4e2c-b297-e6b561440de5",
+          "sourceHandle": "source-top",
+          "targetHandle": "target-bottom",
+          "type": "default",
+          "animated": true,
+          "style": {
+            "stroke": "#7fa94d",
+            "strokeWidth": 4,
+            "startStrokeCap": "none",
+            "endStrokeCap": "arrow",
+            "strokeStyle": "normal",
+            "strokeColor": "#000000",
+            "opacity": 1
+          },
+          "markerEnd": {
+            "type": "arrowclosed"
+          },
+          "zIndex": 500,
+          "data": {},
+          "selected": false
+        },
+        {
+          "id": "7099d41c-815b-4b4d-a7dc-e4aef03f30a0",
+          "source": "4f4f7e7f-8d60-404f-b7a4-51573d816dfa",
+          "target": "edd03ad2-6269-4844-9ec4-834498493fda",
+          "sourceHandle": "source-top",
+          "targetHandle": "target-bottom",
+          "type": "default",
+          "animated": true,
+          "style": {
+            "stroke": "#e08b3a",
+            "strokeWidth": 4,
+            "startStrokeCap": "none",
+            "endStrokeCap": "arrow",
+            "strokeStyle": "normal",
+            "strokeColor": "#000000",
+            "opacity": 1
+          },
+          "markerEnd": {
+            "type": "arrowclosed"
+          },
+          "zIndex": 500,
+          "data": {},
+          "selected": false
+        },
+        {
+          "id": "280e8c26-3caa-4bc7-962c-72517ec1b6fe",
+          "source": "edd03ad2-6269-4844-9ec4-834498493fda",
+          "target": "d734ca91-5d15-4fee-b991-09fe7506ce05",
+          "sourceHandle": "source-top",
+          "targetHandle": "target-bottom",
+          "type": "default",
+          "animated": true,
+          "style": {
+            "stroke": "#7fa94d",
+            "strokeWidth": 4,
+            "startStrokeCap": "none",
+            "endStrokeCap": "arrow",
+            "strokeStyle": "normal",
+            "strokeColor": "#000000",
+            "opacity": 1
+          },
+          "markerEnd": {
+            "type": "arrowclosed"
+          },
+          "zIndex": 500,
+          "data": {},
+          "selected": false
+        },
+        {
+          "id": "c4c29d61-a1f3-444e-992a-5987b80bea89",
+          "source": "d734ca91-5d15-4fee-b991-09fe7506ce05",
+          "target": "fb00644a-ab14-4386-aba8-38210fd9ce15",
+          "sourceHandle": "source-bottom",
+          "targetHandle": "target-top",
+          "type": "default",
+          "animated": true,
+          "style": {
+            "stroke": "#000000",
+            "strokeWidth": 4,
+            "startStrokeCap": "none",
+            "endStrokeCap": "arrow",
+            "strokeStyle": "normal",
+            "strokeColor": "#000000",
+            "opacity": 1
+          },
+          "markerEnd": {
+            "type": "arrowclosed"
+          },
+          "zIndex": 500,
+          "data": {},
+          "selected": false
+        },
+        {
+          "id": "cc900e47-e026-47f3-809a-ede38714e080",
+          "source": "fb00644a-ab14-4386-aba8-38210fd9ce15",
+          "target": "9844b9cd-9d8e-40cb-b7da-5686fc0d14be",
+          "sourceHandle": "source-bottom",
+          "targetHandle": "target-top",
+          "type": "default",
+          "animated": true,
+          "style": {
+            "stroke": "#7291aa",
+            "strokeWidth": 4,
+            "startStrokeCap": "none",
+            "endStrokeCap": "arrow",
+            "strokeStyle": "normal",
+            "strokeColor": "#000000",
+            "opacity": 1
+          },
+          "markerEnd": {
+            "type": "arrowclosed"
+          },
+          "zIndex": 500,
+          "data": {},
+          "selected": false
+        },
+        {
+          "id": "7d7ce13d-5b82-4eb2-a5ad-352d48a58b79",
+          "source": "9844b9cd-9d8e-40cb-b7da-5686fc0d14be",
+          "target": "edd03ad2-6269-4844-9ec4-834498493fda",
+          "sourceHandle": "source-top",
+          "targetHandle": "target-bottom",
+          "type": "default",
+          "animated": true,
+          "style": {
+            "stroke": "#e08b3a",
+            "strokeWidth": 4,
+            "startStrokeCap": "none",
+            "endStrokeCap": "arrow",
+            "strokeStyle": "normal",
+            "strokeColor": "#000000",
+            "opacity": 1
+          },
+          "markerEnd": {
+            "type": "arrowclosed"
+          },
+          "zIndex": 500,
+          "data": {},
+          "selected": false
+        },
+        {
+          "id": "408e3c58-1e35-45ae-a422-bdd62d21da2c",
+          "source": "6032099f-ac00-4500-822b-7b602a64f6a5",
+          "target": "4edfbae5-fc3b-4c41-8da9-4b7e1743e7ac",
+          "sourceHandle": "source-bottom",
+          "targetHandle": "target-top",
+          "type": "default",
+          "animated": true,
+          "style": {
+            "stroke": "#000000",
+            "strokeWidth": 4,
+            "startStrokeCap": "none",
+            "endStrokeCap": "arrow",
+            "strokeStyle": "normal",
+            "strokeColor": "#000000",
+            "opacity": 1
+          },
+          "markerEnd": {
+            "type": "arrowclosed"
+          },
+          "zIndex": 500,
+          "data": {},
+          "selected": false
+        },
+        {
+          "id": "4188ca56-35cf-447b-bef4-bd9f0381d810",
+          "source": "4edfbae5-fc3b-4c41-8da9-4b7e1743e7ac",
+          "target": "34a3787f-5e00-49d5-b274-23295fb86686",
+          "sourceHandle": "source-bottom",
+          "targetHandle": "target-top",
+          "type": "default",
+          "animated": true,
+          "style": {
+            "stroke": "#7291aa",
+            "strokeWidth": 4,
+            "startStrokeCap": "none",
+            "endStrokeCap": "arrow",
+            "strokeStyle": "normal",
+            "strokeColor": "#000000",
+            "opacity": 1
+          },
+          "markerEnd": {
+            "type": "arrowclosed"
+          },
+          "zIndex": 500,
+          "data": {},
+          "selected": false
+        },
+        {
+          "id": "ce356a6c-c927-4fa6-afb6-1c4ef4a9c179",
+          "source": "34a3787f-5e00-49d5-b274-23295fb86686",
+          "target": "edd03ad2-6269-4844-9ec4-834498493fda",
+          "sourceHandle": "source-top",
+          "targetHandle": "target-bottom",
+          "type": "default",
+          "animated": true,
+          "style": {
+            "stroke": "#e08b3a",
+            "strokeWidth": 4,
+            "startStrokeCap": "none",
+            "endStrokeCap": "arrow",
+            "strokeStyle": "normal",
+            "strokeColor": "#000000",
+            "opacity": 1
+          },
+          "markerEnd": {
+            "type": "arrowclosed"
+          },
+          "zIndex": 500,
+          "data": {},
+          "selected": false
+        },
+        {
+          "id": "f13b2ccc-3911-4d45-a6d0-d9b22cec7f07",
+          "source": "ba7f096b-ff89-4610-b57e-1ca6bbc032c8",
+          "target": "244d248c-9479-4b30-9ee6-f0e314da9c05",
+          "sourceHandle": "source-bottom",
+          "targetHandle": "target-top",
+          "type": "default",
+          "animated": true,
+          "style": {
+            "stroke": "#000000",
+            "strokeWidth": 4,
+            "startStrokeCap": "none",
+            "endStrokeCap": "arrow",
+            "strokeStyle": "normal",
+            "strokeColor": "#000000",
+            "opacity": 1
+          },
+          "markerEnd": {
+            "type": "arrowclosed"
+          },
+          "zIndex": 500,
+          "data": {},
+          "selected": false
+        },
+        {
+          "id": "c89319b3-6f48-4ef0-91dd-f12f2370d8f6",
+          "source": "244d248c-9479-4b30-9ee6-f0e314da9c05",
+          "target": "a6d1693b-7784-4dfa-8aa1-e730bd044ee0",
+          "sourceHandle": "source-bottom",
+          "targetHandle": "target-top",
+          "type": "default",
+          "animated": true,
+          "style": {
+            "stroke": "#7291aa",
+            "strokeWidth": 4,
+            "startStrokeCap": "none",
+            "endStrokeCap": "arrow",
+            "strokeStyle": "normal",
+            "strokeColor": "#000000",
+            "opacity": 1
+          },
+          "markerEnd": {
+            "type": "arrowclosed"
+          },
+          "zIndex": 500,
+          "data": {},
+          "selected": false
+        },
+        {
+          "id": "1652c040-7813-43c1-b48f-c5842d14e854",
+          "source": "a6d1693b-7784-4dfa-8aa1-e730bd044ee0",
+          "target": "edd03ad2-6269-4844-9ec4-834498493fda",
+          "sourceHandle": "source-top",
+          "targetHandle": "target-bottom",
+          "type": "default",
+          "animated": true,
+          "style": {
+            "stroke": "#e08b3a",
+            "strokeWidth": 4,
+            "startStrokeCap": "none",
+            "endStrokeCap": "arrow",
+            "strokeStyle": "normal",
+            "strokeColor": "#000000",
+            "opacity": 1
+          },
+          "markerEnd": {
+            "type": "arrowclosed"
+          },
+          "zIndex": 500,
+          "data": {},
+          "selected": false
+        },
+        {
+          "id": "23b842db-fc0f-47d7-b33c-c985c94d14b7",
+          "source": "53f302a5-804c-4675-bc56-27b83edfc484",
+          "target": "9c206ee6-e35c-4f6c-b5eb-0f2dab209284",
+          "sourceHandle": "source-bottom",
+          "targetHandle": "target-top",
+          "type": "default",
+          "animated": true,
+          "style": {
+            "stroke": "#000000",
+            "strokeWidth": 4,
+            "startStrokeCap": "none",
+            "endStrokeCap": "arrow",
+            "strokeStyle": "normal",
+            "strokeColor": "#000000",
+            "opacity": 1
+          },
+          "markerEnd": {
+            "type": "arrowclosed"
+          },
+          "zIndex": 500,
+          "data": {},
+          "selected": false
+        },
+        {
+          "id": "bcaa8db4-c4cc-43bc-ab5a-4c2d36f6cbd5",
+          "source": "9c206ee6-e35c-4f6c-b5eb-0f2dab209284",
+          "target": "d75601f4-4621-4996-9bb8-e7a2fe5b0bb5",
+          "sourceHandle": "source-bottom",
+          "targetHandle": "target-top",
+          "type": "default",
+          "animated": true,
+          "style": {
+            "stroke": "#7291aa",
+            "strokeWidth": 4,
+            "startStrokeCap": "none",
+            "endStrokeCap": "arrow",
+            "strokeStyle": "normal",
+            "strokeColor": "#000000",
+            "opacity": 1
+          },
+          "markerEnd": {
+            "type": "arrowclosed"
+          },
+          "zIndex": 500,
+          "data": {},
+          "selected": false
+        },
+        {
+          "id": "c0155f8c-43d0-4a6a-b6f8-7a05267913f7",
+          "source": "5648b892-1769-4290-bfd8-6fda31326843",
+          "target": "ecdb049c-1c4d-41d8-a8fb-3e24ef90fa0e",
+          "sourceHandle": "source-top",
+          "targetHandle": "target-bottom",
+          "type": "default",
+          "animated": true,
+          "style": {
+            "stroke": "#7fa94d",
+            "strokeWidth": 4,
+            "startStrokeCap": "none",
+            "endStrokeCap": "arrow",
+            "strokeStyle": "normal",
+            "strokeColor": "#000000",
+            "opacity": 1
+          },
+          "markerEnd": {
+            "type": "arrowclosed"
+          },
+          "zIndex": 500,
+          "data": {},
+          "selected": false
+        },
+        {
+          "id": "51ab765d-8663-443c-beaf-113b0e04af4a",
+          "source": "d75601f4-4621-4996-9bb8-e7a2fe5b0bb5",
+          "target": "5648b892-1769-4290-bfd8-6fda31326843",
+          "sourceHandle": "source-top",
+          "targetHandle": "target-bottom",
+          "type": "default",
+          "animated": true,
+          "style": {
+            "stroke": "#e08b3a",
+            "strokeWidth": 4,
+            "startStrokeCap": "none",
+            "endStrokeCap": "arrow",
+            "strokeStyle": "normal",
+            "strokeColor": "#000000",
+            "opacity": 1
+          },
+          "markerEnd": {
+            "type": "arrowclosed"
+          },
+          "zIndex": 500,
+          "data": {},
+          "selected": false
+        },
+        {
+          "id": "922792ec-2a38-4502-8eb7-c53450db7459",
+          "source": "5648b892-1769-4290-bfd8-6fda31326843",
+          "target": "613adce8-1146-4fd1-85bd-d0745f71c53c",
+          "sourceHandle": "source-top",
+          "targetHandle": "target-bottom",
+          "type": "default",
+          "animated": true,
+          "style": {
+            "stroke": "#7fa94d",
+            "strokeWidth": 4,
+            "startStrokeCap": "none",
+            "endStrokeCap": "arrow",
+            "strokeStyle": "normal",
+            "strokeColor": "#000000",
+            "opacity": 1
+          },
+          "markerEnd": {
+            "type": "arrowclosed"
+          },
+          "zIndex": 500,
+          "data": {},
+          "selected": false
+        },
+        {
+          "id": "b01acf3a-be69-4f8b-bfa3-99eb1c5cfc5b",
+          "source": "613adce8-1146-4fd1-85bd-d0745f71c53c",
+          "target": "cf308497-5959-4d0d-bfb2-2f6f8c23b1a0",
+          "sourceHandle": "source-bottom",
+          "targetHandle": "target-top",
+          "type": "default",
+          "animated": true,
+          "style": {
+            "stroke": "#000000",
+            "strokeWidth": 4,
+            "startStrokeCap": "none",
+            "endStrokeCap": "arrow",
+            "strokeStyle": "normal",
+            "strokeColor": "#000000",
+            "opacity": 1
+          },
+          "markerEnd": {
+            "type": "arrowclosed"
+          },
+          "zIndex": 500,
+          "data": {},
+          "selected": false
+        },
+        {
+          "id": "fdab77a9-e424-43ca-9018-195d84610a97",
+          "source": "cf308497-5959-4d0d-bfb2-2f6f8c23b1a0",
+          "target": "1f922d65-a85d-4579-a736-a53bca644fa2",
+          "sourceHandle": "source-bottom",
+          "targetHandle": "target-top",
+          "type": "default",
+          "animated": true,
+          "style": {
+            "stroke": "#7291aa",
+            "strokeWidth": 4,
+            "startStrokeCap": "none",
+            "endStrokeCap": "arrow",
+            "strokeStyle": "normal",
+            "strokeColor": "#000000",
+            "opacity": 1
+          },
+          "markerEnd": {
+            "type": "arrowclosed"
+          },
+          "zIndex": 500,
+          "data": {},
+          "selected": false
+        },
+        {
+          "id": "32a26380-87f5-4b40-9d10-d8e94ef79e5a",
+          "source": "1f922d65-a85d-4579-a736-a53bca644fa2",
+          "target": "5648b892-1769-4290-bfd8-6fda31326843",
+          "sourceHandle": "source-top",
+          "targetHandle": "target-bottom",
+          "type": "default",
+          "animated": true,
+          "style": {
+            "stroke": "#e08b3a",
+            "strokeWidth": 4,
+            "startStrokeCap": "none",
+            "endStrokeCap": "arrow",
+            "strokeStyle": "normal",
+            "strokeColor": "#000000",
+            "opacity": 1
+          },
+          "markerEnd": {
+            "type": "arrowclosed"
+          },
+          "zIndex": 500,
+          "data": {},
+          "selected": false
+        },
+        {
+          "id": "82152e29-09e5-4edc-86a4-31ebd69ae603",
+          "source": "edd03ad2-6269-4844-9ec4-834498493fda",
+          "target": "6032099f-ac00-4500-822b-7b602a64f6a5",
+          "sourceHandle": "source-top",
+          "targetHandle": "target-bottom",
+          "type": "default",
+          "animated": true,
+          "style": {
+            "stroke": "#7fa94d",
+            "strokeWidth": 4,
+            "startStrokeCap": "none",
+            "endStrokeCap": "arrow",
+            "strokeStyle": "normal",
+            "strokeColor": "#000000",
+            "opacity": 1
+          },
+          "markerEnd": {
+            "type": "arrowclosed"
+          },
+          "zIndex": 500,
+          "data": {},
+          "selected": false
+        },
+        {
+          "id": "e336c0ca-2170-4a2b-89dc-9cc68eff170a",
+          "source": "edd03ad2-6269-4844-9ec4-834498493fda",
+          "target": "ba7f096b-ff89-4610-b57e-1ca6bbc032c8",
+          "sourceHandle": "source-top",
+          "targetHandle": "target-bottom",
+          "type": "default",
+          "animated": true,
+          "style": {
+            "stroke": "#7fa94d",
+            "strokeWidth": 4,
+            "startStrokeCap": "none",
+            "endStrokeCap": "arrow",
+            "strokeStyle": "normal",
+            "strokeColor": "#000000",
+            "opacity": 1
+          },
+          "markerEnd": {
+            "type": "arrowclosed"
+          },
+          "zIndex": 500,
+          "data": {},
+          "selected": false
+        }
+      ]
+    }
+  },
+  "metadata": {
+    "80e46e72-b63e-4a16-8889-d8adfb053c26": {
+      "a14c670a-cce7-4e7c-81d3-d713de36f17e": {
+        "meta": {
+          "type": "MODEL_CONTEXT",
+          "title": "Federation Learning",
+          "codeGen": {
+            "application": "Federation Learning",
+            "rootPackage": "tech.medo"
+          }
+        }
+      },
+      "9dd156b5-9d6a-4412-a003-ffa74d568b6b": {
+        "meta": {
+          "type": "CHAPTER",
+          "timelineData": {
+            "rows": [
+              {
+                "id": "c8ed7932-08c7-4817-88af-679217926c7b",
+                "type": "actor",
+                "height": 320,
+                "label": "Actor"
+              },
+              {
+                "id": "092d97e6-c20d-436c-b8bd-94a3fc46bfd7",
+                "type": "interaction",
+                "height": 320,
+                "label": "Interaction"
+              },
+              {
+                "id": "eb4ee9ed-18f4-45ad-b23b-5810cc62d02f",
+                "type": "swimlane",
+                "height": 320,
+                "label": "Federation"
+              },
+              {
+                "id": "89912590-0042-44c4-a879-7f0f7af0a4bf",
+                "type": "swimlane",
+                "height": 320,
+                "label": "Organization"
+              },
+              {
+                "id": "e24154e8-208e-4ba3-8884-fece910584a0",
+                "type": "swimlane",
+                "height": 320,
+                "label": "Membership"
+              },
+              {
+                "id": "38973c9d-ef21-408b-a451-cc9a2334c154",
+                "type": "swimlane",
+                "height": 320,
+                "label": "Node Identity"
+              },
+              {
+                "id": "1d351d1b-2b18-4179-8bd4-cad326ee9ff5",
+                "type": "spec",
+                "height": 320,
+                "label": "Spec Lane"
+              }
+            ],
+            "columns": [
+              {
+                "id": "3ec59b75-4837-4b01-a928-773d285810a0",
+                "width": 450
+              },
+              {
+                "id": "332e662f-0680-4501-bf6c-e7b0fda54011",
+                "width": 450
+              },
+              {
+                "id": "10e085bc-410d-4abb-9366-3b3b090ea1ac",
+                "width": 450
+              },
+              {
+                "id": "f143e6ed-557d-42e1-9ff8-17f42b7badde",
+                "width": 450
+              },
+              {
+                "id": "fb6ea317-27c3-4996-ad58-569479f94680",
+                "width": 450
+              },
+              {
+                "id": "25b5d202-49f5-4c94-994f-d3a0ccaa805b",
+                "width": 450
+              },
+              {
+                "id": "b1b82bf6-8cd6-4aca-9a3b-ff69bac4fa88",
+                "width": 450
+              },
+              {
+                "id": "ab29d2df-6f21-470f-92da-55526de08fcf",
+                "width": 450
+              },
+              {
+                "id": "93d94916-692d-438f-b122-ed3aaf47e70d",
+                "width": 450
+              },
+              {
+                "id": "05e9e009-2990-4076-b057-8059945cf83a",
+                "width": 450
+              },
+              {
+                "id": "370925c9-0819-4f59-9bd7-815c3ce54d1c",
+                "width": 450
+              },
+              {
+                "id": "a025dd4b-5df2-401c-9f01-73ef4fb72b7f",
+                "width": 450
+              },
+              {
+                "id": "17838863-9c39-4af9-a171-b74b86d758b5",
+                "width": 450
+              },
+              {
+                "id": "7c5e6e37-0d8d-4dc4-b891-c21ef6779fdb",
+                "width": 450
+              },
+              {
+                "id": "2ba49fe7-52b8-4700-993e-ed6b150ba1f5",
+                "width": 450
+              },
+              {
+                "id": "35e44d4a-1195-4d70-9400-3b592114fd4c",
+                "width": 450
+              }
+            ],
+            "cells": [
+              {
+                "id": "4e946fa1-3b9f-49a6-8b6b-767f7c131c1b",
+                "rowId": "c8ed7932-08c7-4817-88af-679217926c7b",
+                "colId": "3ec59b75-4837-4b01-a928-773d285810a0",
+                "nodeType": "screen",
+                "nodeId": "277aa55c-2a2d-464b-91eb-25917b65a524"
+              },
+              {
+                "id": "93f9d602-b669-4b98-b2b7-42242718a9c3",
+                "rowId": "c8ed7932-08c7-4817-88af-679217926c7b",
+                "colId": "332e662f-0680-4501-bf6c-e7b0fda54011",
+                "nodeType": "screen",
+                "nodeId": "956b839a-6e9f-483d-8df7-329fa9361164"
+              },
+              {
+                "id": "7e1f25fb-7a83-4e87-bdb2-82da144b2ff1",
+                "rowId": "c8ed7932-08c7-4817-88af-679217926c7b",
+                "colId": "10e085bc-410d-4abb-9366-3b3b090ea1ac",
+                "nodeType": "screen",
+                "nodeId": "ce4bfa4d-b05b-41f9-b886-a4c14ae204a1"
+              },
+              {
+                "id": "b73fa522-91aa-4485-b5cb-39e63f92f65f",
+                "rowId": "092d97e6-c20d-436c-b8bd-94a3fc46bfd7",
+                "colId": "3ec59b75-4837-4b01-a928-773d285810a0",
+                "nodeType": "command",
+                "nodeId": "1d5a92ac-38fe-453a-9635-0519d59b3cae"
+              },
+              {
+                "id": "04c2d8a7-3de7-4bbf-b48c-4d454f64f6b9",
+                "rowId": "092d97e6-c20d-436c-b8bd-94a3fc46bfd7",
+                "colId": "332e662f-0680-4501-bf6c-e7b0fda54011",
+                "nodeType": "readmodel",
+                "nodeId": "9ed09729-fb1b-498f-9203-7346bf05acf9"
+              },
+              {
+                "id": "ce58353a-c5bf-43dc-95bf-b9f0f8ec9d66",
+                "rowId": "092d97e6-c20d-436c-b8bd-94a3fc46bfd7",
+                "colId": "10e085bc-410d-4abb-9366-3b3b090ea1ac",
+                "nodeType": "command",
+                "nodeId": "d5fa6661-91f5-4171-86c0-3cfad01bcecf"
+              },
+              {
+                "id": "4853e768-1b80-42ae-9424-ad687afb52b3",
+                "rowId": "eb4ee9ed-18f4-45ad-b23b-5810cc62d02f",
+                "colId": "3ec59b75-4837-4b01-a928-773d285810a0",
+                "nodeType": "event",
+                "nodeId": "d530bf12-9901-424f-b33c-97b83c75f4f0"
+              },
+              {
+                "id": "ecebe459-5b73-41d9-88f3-4c13fc15b778",
+                "rowId": "eb4ee9ed-18f4-45ad-b23b-5810cc62d02f",
+                "colId": "332e662f-0680-4501-bf6c-e7b0fda54011"
+              },
+              {
+                "id": "61badce9-554e-457e-b9cd-0ea93ffee29f",
+                "rowId": "eb4ee9ed-18f4-45ad-b23b-5810cc62d02f",
+                "colId": "10e085bc-410d-4abb-9366-3b3b090ea1ac",
+                "nodeType": "event",
+                "nodeId": "ae7d4815-f052-4745-a35e-5854ad5708bd"
+              },
+              {
+                "id": "4660e408-f64f-43b6-b1a4-e7a76cf33d7a",
+                "rowId": "1d351d1b-2b18-4179-8bd4-cad326ee9ff5",
+                "colId": "3ec59b75-4837-4b01-a928-773d285810a0"
+              },
+              {
+                "id": "7c2dc333-a2db-4e01-86d9-91935bede1ae",
+                "rowId": "1d351d1b-2b18-4179-8bd4-cad326ee9ff5",
+                "colId": "332e662f-0680-4501-bf6c-e7b0fda54011"
+              },
+              {
+                "id": "d21414c3-3ff7-41ab-8741-1f6c6f23cd78",
+                "rowId": "1d351d1b-2b18-4179-8bd4-cad326ee9ff5",
+                "colId": "10e085bc-410d-4abb-9366-3b3b090ea1ac",
+                "nodeType": "spec",
+                "nodeId": "e27f75ba-5a14-4a5c-bae4-2656de50f786"
+              },
+              {
+                "id": "b295a75f-110c-4c43-b5c1-95ad892fe3d9",
+                "rowId": "c8ed7932-08c7-4817-88af-679217926c7b",
+                "colId": "f143e6ed-557d-42e1-9ff8-17f42b7badde",
+                "nodeType": "screen",
+                "nodeId": "9067cb44-ee71-4498-b7e1-37538dae233f"
+              },
+              {
+                "id": "611754ec-ec0b-47be-a393-9d9d8d9d94b3",
+                "rowId": "092d97e6-c20d-436c-b8bd-94a3fc46bfd7",
+                "colId": "f143e6ed-557d-42e1-9ff8-17f42b7badde",
+                "nodeType": "command",
+                "nodeId": "71b608d4-0390-4d62-bd4d-ae376213b6b5"
+              },
+              {
+                "id": "c6cb87c1-1daf-445d-965a-b2809dfa651f",
+                "rowId": "eb4ee9ed-18f4-45ad-b23b-5810cc62d02f",
+                "colId": "f143e6ed-557d-42e1-9ff8-17f42b7badde",
+                "nodeType": "event",
+                "nodeId": "8155bf2a-168a-4507-b841-43c8244ead50"
+              },
+              {
+                "id": "00c69dd8-65b6-47b7-83ba-8013b5753c2a",
+                "rowId": "1d351d1b-2b18-4179-8bd4-cad326ee9ff5",
+                "colId": "f143e6ed-557d-42e1-9ff8-17f42b7badde"
+              },
+              {
+                "id": "60ff04cb-f211-435e-bcb6-aebeea2a2b41",
+                "rowId": "c8ed7932-08c7-4817-88af-679217926c7b",
+                "colId": "25b5d202-49f5-4c94-994f-d3a0ccaa805b",
+                "nodeType": "screen",
+                "nodeId": "5348ae61-51e5-4cb9-ba43-275e53a1161c"
+              },
+              {
+                "id": "172e3e51-c5f0-4832-b70a-83b0e76421b2",
+                "rowId": "092d97e6-c20d-436c-b8bd-94a3fc46bfd7",
+                "colId": "25b5d202-49f5-4c94-994f-d3a0ccaa805b",
+                "nodeType": "readmodel",
+                "nodeId": "e2b61e3a-c04f-441c-9b82-24b3af3d430d"
+              },
+              {
+                "id": "bdea335e-2cc5-4a28-808f-142a69fe63be",
+                "rowId": "eb4ee9ed-18f4-45ad-b23b-5810cc62d02f",
+                "colId": "25b5d202-49f5-4c94-994f-d3a0ccaa805b"
+              },
+              {
+                "id": "d18acfd0-b85b-41b5-95b9-ad10ad562928",
+                "rowId": "1d351d1b-2b18-4179-8bd4-cad326ee9ff5",
+                "colId": "25b5d202-49f5-4c94-994f-d3a0ccaa805b"
+              },
+              {
+                "id": "3d16e469-71de-42a1-99f1-59f59e764221",
+                "rowId": "c8ed7932-08c7-4817-88af-679217926c7b",
+                "colId": "fb6ea317-27c3-4996-ad58-569479f94680",
+                "nodeType": "screen",
+                "nodeId": "1cf5ed3f-1830-4c6d-aed5-238dc5177c34"
+              },
+              {
+                "id": "e6e37a35-aade-447b-9658-3f621460b93d",
+                "rowId": "092d97e6-c20d-436c-b8bd-94a3fc46bfd7",
+                "colId": "fb6ea317-27c3-4996-ad58-569479f94680",
+                "nodeType": "command",
+                "nodeId": "a87dde6c-0a64-4560-8a59-587cf9025336"
+              },
+              {
+                "id": "18d9cd55-a28c-42c2-972d-9adcc4044b63",
+                "rowId": "eb4ee9ed-18f4-45ad-b23b-5810cc62d02f",
+                "colId": "fb6ea317-27c3-4996-ad58-569479f94680"
+              },
+              {
+                "id": "4f04fe3a-8dcc-4733-af14-6bd1d22b7bba",
+                "rowId": "1d351d1b-2b18-4179-8bd4-cad326ee9ff5",
+                "colId": "fb6ea317-27c3-4996-ad58-569479f94680"
+              },
+              {
+                "id": "cell-89912590-0042-44c4-a879-7f0f7af0a4bf-3ec59b75-4837-4b01-a928-773d285810a0",
+                "rowId": "89912590-0042-44c4-a879-7f0f7af0a4bf",
+                "colId": "3ec59b75-4837-4b01-a928-773d285810a0"
+              },
+              {
+                "id": "cell-89912590-0042-44c4-a879-7f0f7af0a4bf-332e662f-0680-4501-bf6c-e7b0fda54011",
+                "rowId": "89912590-0042-44c4-a879-7f0f7af0a4bf",
+                "colId": "332e662f-0680-4501-bf6c-e7b0fda54011"
+              },
+              {
+                "id": "cell-89912590-0042-44c4-a879-7f0f7af0a4bf-10e085bc-410d-4abb-9366-3b3b090ea1ac",
+                "rowId": "89912590-0042-44c4-a879-7f0f7af0a4bf",
+                "colId": "10e085bc-410d-4abb-9366-3b3b090ea1ac"
+              },
+              {
+                "id": "cell-89912590-0042-44c4-a879-7f0f7af0a4bf-f143e6ed-557d-42e1-9ff8-17f42b7badde",
+                "rowId": "89912590-0042-44c4-a879-7f0f7af0a4bf",
+                "colId": "f143e6ed-557d-42e1-9ff8-17f42b7badde"
+              },
+              {
+                "id": "cell-89912590-0042-44c4-a879-7f0f7af0a4bf-fb6ea317-27c3-4996-ad58-569479f94680",
+                "rowId": "89912590-0042-44c4-a879-7f0f7af0a4bf",
+                "colId": "fb6ea317-27c3-4996-ad58-569479f94680",
+                "nodeType": "event",
+                "nodeId": "cdf9d15c-4eec-48d3-90d6-d150a6d36174"
+              },
+              {
+                "id": "cell-89912590-0042-44c4-a879-7f0f7af0a4bf-25b5d202-49f5-4c94-994f-d3a0ccaa805b",
+                "rowId": "89912590-0042-44c4-a879-7f0f7af0a4bf",
+                "colId": "25b5d202-49f5-4c94-994f-d3a0ccaa805b"
+              },
+              {
+                "id": "4f001288-2e16-4339-93ad-8e06c317a78b",
+                "rowId": "c8ed7932-08c7-4817-88af-679217926c7b",
+                "colId": "b1b82bf6-8cd6-4aca-9a3b-ff69bac4fa88",
+                "nodeType": "screen",
+                "nodeId": "922d0ce6-af30-49d6-b4ba-5ce73953ed41"
+              },
+              {
+                "id": "aee937fd-291a-451c-ae41-67eb14d0a9d7",
+                "rowId": "092d97e6-c20d-436c-b8bd-94a3fc46bfd7",
+                "colId": "b1b82bf6-8cd6-4aca-9a3b-ff69bac4fa88",
+                "nodeType": "command",
+                "nodeId": "784e4666-f7a3-4545-8f36-7c7d80bada59"
+              },
+              {
+                "id": "2028ae38-9991-4f83-ad59-b7f0a8d05e28",
+                "rowId": "eb4ee9ed-18f4-45ad-b23b-5810cc62d02f",
+                "colId": "b1b82bf6-8cd6-4aca-9a3b-ff69bac4fa88"
+              },
+              {
+                "id": "7e267824-2d42-4e6a-ad98-d1d75fe340b8",
+                "rowId": "89912590-0042-44c4-a879-7f0f7af0a4bf",
+                "colId": "b1b82bf6-8cd6-4aca-9a3b-ff69bac4fa88",
+                "nodeType": "event",
+                "nodeId": "0af18b77-ce77-43e7-b376-ef0c2395045a"
+              },
+              {
+                "id": "1faf75f8-8236-40ea-917e-98f686518923",
+                "rowId": "1d351d1b-2b18-4179-8bd4-cad326ee9ff5",
+                "colId": "b1b82bf6-8cd6-4aca-9a3b-ff69bac4fa88"
+              },
+              {
+                "id": "00f705f8-41f8-4e80-a907-f2c0b43eb16b",
+                "rowId": "c8ed7932-08c7-4817-88af-679217926c7b",
+                "colId": "ab29d2df-6f21-470f-92da-55526de08fcf",
+                "nodeType": "screen",
+                "nodeId": "bc692409-f48e-4b11-b2e1-4db0bbba484c"
+              },
+              {
+                "id": "4592bf52-4191-4131-be51-26561a08aabc",
+                "rowId": "092d97e6-c20d-436c-b8bd-94a3fc46bfd7",
+                "colId": "ab29d2df-6f21-470f-92da-55526de08fcf",
+                "nodeType": "command",
+                "nodeId": "d210a12c-aa19-4e2c-aa12-c6bcd49ec4fc"
+              },
+              {
+                "id": "afe75942-98f8-46ab-992b-7b9b197c3f42",
+                "rowId": "eb4ee9ed-18f4-45ad-b23b-5810cc62d02f",
+                "colId": "ab29d2df-6f21-470f-92da-55526de08fcf"
+              },
+              {
+                "id": "85fa13e6-753f-4082-bd54-ba621c819308",
+                "rowId": "89912590-0042-44c4-a879-7f0f7af0a4bf",
+                "colId": "ab29d2df-6f21-470f-92da-55526de08fcf"
+              },
+              {
+                "id": "a5b96104-001c-44e1-9d85-a0ddfd0cdecc",
+                "rowId": "1d351d1b-2b18-4179-8bd4-cad326ee9ff5",
+                "colId": "ab29d2df-6f21-470f-92da-55526de08fcf"
+              },
+              {
+                "id": "cell-e24154e8-208e-4ba3-8884-fece910584a0-3ec59b75-4837-4b01-a928-773d285810a0",
+                "rowId": "e24154e8-208e-4ba3-8884-fece910584a0",
+                "colId": "3ec59b75-4837-4b01-a928-773d285810a0"
+              },
+              {
+                "id": "cell-e24154e8-208e-4ba3-8884-fece910584a0-332e662f-0680-4501-bf6c-e7b0fda54011",
+                "rowId": "e24154e8-208e-4ba3-8884-fece910584a0",
+                "colId": "332e662f-0680-4501-bf6c-e7b0fda54011"
+              },
+              {
+                "id": "cell-e24154e8-208e-4ba3-8884-fece910584a0-10e085bc-410d-4abb-9366-3b3b090ea1ac",
+                "rowId": "e24154e8-208e-4ba3-8884-fece910584a0",
+                "colId": "10e085bc-410d-4abb-9366-3b3b090ea1ac"
+              },
+              {
+                "id": "cell-e24154e8-208e-4ba3-8884-fece910584a0-f143e6ed-557d-42e1-9ff8-17f42b7badde",
+                "rowId": "e24154e8-208e-4ba3-8884-fece910584a0",
+                "colId": "f143e6ed-557d-42e1-9ff8-17f42b7badde"
+              },
+              {
+                "id": "cell-e24154e8-208e-4ba3-8884-fece910584a0-fb6ea317-27c3-4996-ad58-569479f94680",
+                "rowId": "e24154e8-208e-4ba3-8884-fece910584a0",
+                "colId": "fb6ea317-27c3-4996-ad58-569479f94680"
+              },
+              {
+                "id": "cell-e24154e8-208e-4ba3-8884-fece910584a0-25b5d202-49f5-4c94-994f-d3a0ccaa805b",
+                "rowId": "e24154e8-208e-4ba3-8884-fece910584a0",
+                "colId": "25b5d202-49f5-4c94-994f-d3a0ccaa805b"
+              },
+              {
+                "id": "cell-e24154e8-208e-4ba3-8884-fece910584a0-b1b82bf6-8cd6-4aca-9a3b-ff69bac4fa88",
+                "rowId": "e24154e8-208e-4ba3-8884-fece910584a0",
+                "colId": "b1b82bf6-8cd6-4aca-9a3b-ff69bac4fa88"
+              },
+              {
+                "id": "cell-e24154e8-208e-4ba3-8884-fece910584a0-ab29d2df-6f21-470f-92da-55526de08fcf",
+                "rowId": "e24154e8-208e-4ba3-8884-fece910584a0",
+                "colId": "ab29d2df-6f21-470f-92da-55526de08fcf",
+                "nodeType": "event",
+                "nodeId": "4f4f7e7f-8d60-404f-b7a4-51573d816dfa"
+              },
+              {
+                "id": "337c00f8-092d-4fc9-96dd-660ffba969ec",
+                "rowId": "c8ed7932-08c7-4817-88af-679217926c7b",
+                "colId": "93d94916-692d-438f-b122-ed3aaf47e70d",
+                "nodeType": "screen",
+                "nodeId": "94693f30-6ffe-4e2c-b297-e6b561440de5"
+              },
+              {
+                "id": "89f85188-a701-4915-8f35-1d49b98dd457",
+                "rowId": "092d97e6-c20d-436c-b8bd-94a3fc46bfd7",
+                "colId": "93d94916-692d-438f-b122-ed3aaf47e70d",
+                "nodeType": "readmodel",
+                "nodeId": "edd03ad2-6269-4844-9ec4-834498493fda"
+              },
+              {
+                "id": "1a527636-5557-4cc5-a503-973445464a6c",
+                "rowId": "eb4ee9ed-18f4-45ad-b23b-5810cc62d02f",
+                "colId": "93d94916-692d-438f-b122-ed3aaf47e70d"
+              },
+              {
+                "id": "a4bf5d89-fb90-4573-9552-05c4cdb4d055",
+                "rowId": "89912590-0042-44c4-a879-7f0f7af0a4bf",
+                "colId": "93d94916-692d-438f-b122-ed3aaf47e70d"
+              },
+              {
+                "id": "d3aebc07-e6f7-4e0e-9b34-f485a8637149",
+                "rowId": "e24154e8-208e-4ba3-8884-fece910584a0",
+                "colId": "93d94916-692d-438f-b122-ed3aaf47e70d"
+              },
+              {
+                "id": "7e857f29-2074-4a5d-a03a-2614f5593b1b",
+                "rowId": "1d351d1b-2b18-4179-8bd4-cad326ee9ff5",
+                "colId": "93d94916-692d-438f-b122-ed3aaf47e70d"
+              },
+              {
+                "id": "98744dc6-1db6-4a44-9c4f-efe2ebbbce9e",
+                "rowId": "c8ed7932-08c7-4817-88af-679217926c7b",
+                "colId": "05e9e009-2990-4076-b057-8059945cf83a",
+                "nodeType": "screen",
+                "nodeId": "d734ca91-5d15-4fee-b991-09fe7506ce05"
+              },
+              {
+                "id": "1b6179b4-c2a3-448c-9a3f-10756d8a9bfa",
+                "rowId": "092d97e6-c20d-436c-b8bd-94a3fc46bfd7",
+                "colId": "05e9e009-2990-4076-b057-8059945cf83a",
+                "nodeType": "command",
+                "nodeId": "fb00644a-ab14-4386-aba8-38210fd9ce15"
+              },
+              {
+                "id": "50fe5bb5-586a-4ddf-b4c2-0a1cc85e5c27",
+                "rowId": "eb4ee9ed-18f4-45ad-b23b-5810cc62d02f",
+                "colId": "05e9e009-2990-4076-b057-8059945cf83a"
+              },
+              {
+                "id": "b0fce2a1-a654-48e1-a76d-b3fc7ede881c",
+                "rowId": "89912590-0042-44c4-a879-7f0f7af0a4bf",
+                "colId": "05e9e009-2990-4076-b057-8059945cf83a"
+              },
+              {
+                "id": "0c21b1e4-197d-4892-9e3e-25b21aceb149",
+                "rowId": "e24154e8-208e-4ba3-8884-fece910584a0",
+                "colId": "05e9e009-2990-4076-b057-8059945cf83a",
+                "nodeType": "event",
+                "nodeId": "9844b9cd-9d8e-40cb-b7da-5686fc0d14be"
+              },
+              {
+                "id": "2451b4ad-5930-46af-a3da-cc644b5486a6",
+                "rowId": "1d351d1b-2b18-4179-8bd4-cad326ee9ff5",
+                "colId": "05e9e009-2990-4076-b057-8059945cf83a"
+              },
+              {
+                "id": "cell-38973c9d-ef21-408b-a451-cc9a2334c154-3ec59b75-4837-4b01-a928-773d285810a0",
+                "rowId": "38973c9d-ef21-408b-a451-cc9a2334c154",
+                "colId": "3ec59b75-4837-4b01-a928-773d285810a0"
+              },
+              {
+                "id": "cell-38973c9d-ef21-408b-a451-cc9a2334c154-332e662f-0680-4501-bf6c-e7b0fda54011",
+                "rowId": "38973c9d-ef21-408b-a451-cc9a2334c154",
+                "colId": "332e662f-0680-4501-bf6c-e7b0fda54011"
+              },
+              {
+                "id": "cell-38973c9d-ef21-408b-a451-cc9a2334c154-10e085bc-410d-4abb-9366-3b3b090ea1ac",
+                "rowId": "38973c9d-ef21-408b-a451-cc9a2334c154",
+                "colId": "10e085bc-410d-4abb-9366-3b3b090ea1ac"
+              },
+              {
+                "id": "cell-38973c9d-ef21-408b-a451-cc9a2334c154-f143e6ed-557d-42e1-9ff8-17f42b7badde",
+                "rowId": "38973c9d-ef21-408b-a451-cc9a2334c154",
+                "colId": "f143e6ed-557d-42e1-9ff8-17f42b7badde"
+              },
+              {
+                "id": "cell-38973c9d-ef21-408b-a451-cc9a2334c154-fb6ea317-27c3-4996-ad58-569479f94680",
+                "rowId": "38973c9d-ef21-408b-a451-cc9a2334c154",
+                "colId": "fb6ea317-27c3-4996-ad58-569479f94680"
+              },
+              {
+                "id": "cell-38973c9d-ef21-408b-a451-cc9a2334c154-25b5d202-49f5-4c94-994f-d3a0ccaa805b",
+                "rowId": "38973c9d-ef21-408b-a451-cc9a2334c154",
+                "colId": "25b5d202-49f5-4c94-994f-d3a0ccaa805b"
+              },
+              {
+                "id": "cell-38973c9d-ef21-408b-a451-cc9a2334c154-b1b82bf6-8cd6-4aca-9a3b-ff69bac4fa88",
+                "rowId": "38973c9d-ef21-408b-a451-cc9a2334c154",
+                "colId": "b1b82bf6-8cd6-4aca-9a3b-ff69bac4fa88"
+              },
+              {
+                "id": "cell-38973c9d-ef21-408b-a451-cc9a2334c154-ab29d2df-6f21-470f-92da-55526de08fcf",
+                "rowId": "38973c9d-ef21-408b-a451-cc9a2334c154",
+                "colId": "ab29d2df-6f21-470f-92da-55526de08fcf"
+              },
+              {
+                "id": "cell-38973c9d-ef21-408b-a451-cc9a2334c154-93d94916-692d-438f-b122-ed3aaf47e70d",
+                "rowId": "38973c9d-ef21-408b-a451-cc9a2334c154",
+                "colId": "93d94916-692d-438f-b122-ed3aaf47e70d"
+              },
+              {
+                "id": "cell-38973c9d-ef21-408b-a451-cc9a2334c154-05e9e009-2990-4076-b057-8059945cf83a",
+                "rowId": "38973c9d-ef21-408b-a451-cc9a2334c154",
+                "colId": "05e9e009-2990-4076-b057-8059945cf83a"
+              },
+              {
+                "id": "a41b020b-1287-4863-995e-292ffc19f70d",
+                "rowId": "c8ed7932-08c7-4817-88af-679217926c7b",
+                "colId": "370925c9-0819-4f59-9bd7-815c3ce54d1c",
+                "nodeType": "screen",
+                "nodeId": "6032099f-ac00-4500-822b-7b602a64f6a5"
+              },
+              {
+                "id": "7740d6d9-ba67-480c-be26-44ff8dad46b6",
+                "rowId": "092d97e6-c20d-436c-b8bd-94a3fc46bfd7",
+                "colId": "370925c9-0819-4f59-9bd7-815c3ce54d1c",
+                "nodeType": "command",
+                "nodeId": "4edfbae5-fc3b-4c41-8da9-4b7e1743e7ac"
+              },
+              {
+                "id": "a5f1b769-6baf-43e2-b7c6-0f0755594f9c",
+                "rowId": "eb4ee9ed-18f4-45ad-b23b-5810cc62d02f",
+                "colId": "370925c9-0819-4f59-9bd7-815c3ce54d1c"
+              },
+              {
+                "id": "4f20837a-158a-4c10-a474-0c928643ecc3",
+                "rowId": "89912590-0042-44c4-a879-7f0f7af0a4bf",
+                "colId": "370925c9-0819-4f59-9bd7-815c3ce54d1c"
+              },
+              {
+                "id": "6595237b-313f-4b86-97f4-65e7a859a82e",
+                "rowId": "e24154e8-208e-4ba3-8884-fece910584a0",
+                "colId": "370925c9-0819-4f59-9bd7-815c3ce54d1c",
+                "nodeType": "event",
+                "nodeId": "34a3787f-5e00-49d5-b274-23295fb86686"
+              },
+              {
+                "id": "69f938b3-9efa-4caa-8455-9cd916614d88",
+                "rowId": "38973c9d-ef21-408b-a451-cc9a2334c154",
+                "colId": "370925c9-0819-4f59-9bd7-815c3ce54d1c"
+              },
+              {
+                "id": "f48d4d91-2737-4454-81bd-7e365f98217c",
+                "rowId": "1d351d1b-2b18-4179-8bd4-cad326ee9ff5",
+                "colId": "370925c9-0819-4f59-9bd7-815c3ce54d1c"
+              },
+              {
+                "id": "f0b324e5-3b0a-4df5-bebf-68e621b9de80",
+                "rowId": "c8ed7932-08c7-4817-88af-679217926c7b",
+                "colId": "a025dd4b-5df2-401c-9f01-73ef4fb72b7f",
+                "nodeType": "screen",
+                "nodeId": "ba7f096b-ff89-4610-b57e-1ca6bbc032c8"
+              },
+              {
+                "id": "5fabd701-f4cd-466f-b647-a9363a113b57",
+                "rowId": "092d97e6-c20d-436c-b8bd-94a3fc46bfd7",
+                "colId": "a025dd4b-5df2-401c-9f01-73ef4fb72b7f",
+                "nodeType": "command",
+                "nodeId": "244d248c-9479-4b30-9ee6-f0e314da9c05"
+              },
+              {
+                "id": "1c728e6a-bd18-4346-a268-c54953979f7e",
+                "rowId": "eb4ee9ed-18f4-45ad-b23b-5810cc62d02f",
+                "colId": "a025dd4b-5df2-401c-9f01-73ef4fb72b7f"
+              },
+              {
+                "id": "9c8ba314-5ed6-4593-94ce-7eddebcdaa14",
+                "rowId": "89912590-0042-44c4-a879-7f0f7af0a4bf",
+                "colId": "a025dd4b-5df2-401c-9f01-73ef4fb72b7f"
+              },
+              {
+                "id": "f2e6e8a7-0b24-4e4b-8ef4-2a5941a31e61",
+                "rowId": "e24154e8-208e-4ba3-8884-fece910584a0",
+                "colId": "a025dd4b-5df2-401c-9f01-73ef4fb72b7f",
+                "nodeType": "event",
+                "nodeId": "a6d1693b-7784-4dfa-8aa1-e730bd044ee0"
+              },
+              {
+                "id": "cee298d4-0049-4e47-bcd9-80c61a3a4ef4",
+                "rowId": "38973c9d-ef21-408b-a451-cc9a2334c154",
+                "colId": "a025dd4b-5df2-401c-9f01-73ef4fb72b7f"
+              },
+              {
+                "id": "e06012e8-10d0-4401-afd2-d045a31575cd",
+                "rowId": "1d351d1b-2b18-4179-8bd4-cad326ee9ff5",
+                "colId": "a025dd4b-5df2-401c-9f01-73ef4fb72b7f"
+              },
+              {
+                "id": "b112aad5-f407-4eef-abe4-c963fad5a9b1",
+                "rowId": "c8ed7932-08c7-4817-88af-679217926c7b",
+                "colId": "17838863-9c39-4af9-a171-b74b86d758b5",
+                "nodeType": "screen",
+                "nodeId": "53f302a5-804c-4675-bc56-27b83edfc484"
+              },
+              {
+                "id": "b38fb29e-f13f-4af9-995d-9eab100d33d6",
+                "rowId": "092d97e6-c20d-436c-b8bd-94a3fc46bfd7",
+                "colId": "17838863-9c39-4af9-a171-b74b86d758b5",
+                "nodeType": "command",
+                "nodeId": "9c206ee6-e35c-4f6c-b5eb-0f2dab209284"
+              },
+              {
+                "id": "e32b5e88-e4eb-4e50-9927-7a0b6462ce80",
+                "rowId": "eb4ee9ed-18f4-45ad-b23b-5810cc62d02f",
+                "colId": "17838863-9c39-4af9-a171-b74b86d758b5"
+              },
+              {
+                "id": "66ab4170-f8f8-4acc-8e9a-b3e4a83779bd",
+                "rowId": "89912590-0042-44c4-a879-7f0f7af0a4bf",
+                "colId": "17838863-9c39-4af9-a171-b74b86d758b5"
+              },
+              {
+                "id": "164f8647-c8f1-4527-9e7a-d7820ca6a19f",
+                "rowId": "e24154e8-208e-4ba3-8884-fece910584a0",
+                "colId": "17838863-9c39-4af9-a171-b74b86d758b5"
+              },
+              {
+                "id": "6c50733d-617d-44ff-ba0d-b7d3cdc00ec8",
+                "rowId": "38973c9d-ef21-408b-a451-cc9a2334c154",
+                "colId": "17838863-9c39-4af9-a171-b74b86d758b5",
+                "nodeType": "event",
+                "nodeId": "d75601f4-4621-4996-9bb8-e7a2fe5b0bb5"
+              },
+              {
+                "id": "aad06260-fd43-4dd7-a69c-abd7c9cfc539",
+                "rowId": "1d351d1b-2b18-4179-8bd4-cad326ee9ff5",
+                "colId": "17838863-9c39-4af9-a171-b74b86d758b5"
+              },
+              {
+                "id": "5f6f9417-97bd-49e4-88fb-78c8f182798e",
+                "rowId": "c8ed7932-08c7-4817-88af-679217926c7b",
+                "colId": "7c5e6e37-0d8d-4dc4-b891-c21ef6779fdb",
+                "nodeType": "screen",
+                "nodeId": "ecdb049c-1c4d-41d8-a8fb-3e24ef90fa0e"
+              },
+              {
+                "id": "319405cb-f19e-4c91-afe0-13eeb0914d1d",
+                "rowId": "092d97e6-c20d-436c-b8bd-94a3fc46bfd7",
+                "colId": "7c5e6e37-0d8d-4dc4-b891-c21ef6779fdb",
+                "nodeType": "readmodel",
+                "nodeId": "5648b892-1769-4290-bfd8-6fda31326843"
+              },
+              {
+                "id": "68460df3-d950-4c26-a877-e033c17bf3da",
+                "rowId": "eb4ee9ed-18f4-45ad-b23b-5810cc62d02f",
+                "colId": "7c5e6e37-0d8d-4dc4-b891-c21ef6779fdb"
+              },
+              {
+                "id": "52a2ae54-d7c7-404d-aa01-f7843594d4c8",
+                "rowId": "89912590-0042-44c4-a879-7f0f7af0a4bf",
+                "colId": "7c5e6e37-0d8d-4dc4-b891-c21ef6779fdb"
+              },
+              {
+                "id": "998990da-6490-43e9-a2ad-9fd94afecbb3",
+                "rowId": "e24154e8-208e-4ba3-8884-fece910584a0",
+                "colId": "7c5e6e37-0d8d-4dc4-b891-c21ef6779fdb"
+              },
+              {
+                "id": "d8bf8deb-b2c2-4dbf-af04-d4b3b38267cf",
+                "rowId": "38973c9d-ef21-408b-a451-cc9a2334c154",
+                "colId": "7c5e6e37-0d8d-4dc4-b891-c21ef6779fdb"
+              },
+              {
+                "id": "7516a53c-6439-47cc-b872-b035dd34d843",
+                "rowId": "1d351d1b-2b18-4179-8bd4-cad326ee9ff5",
+                "colId": "7c5e6e37-0d8d-4dc4-b891-c21ef6779fdb"
+              },
+              {
+                "id": "dfd1c02c-cfed-4eb0-ab0b-b669c01f1fd9",
+                "rowId": "c8ed7932-08c7-4817-88af-679217926c7b",
+                "colId": "2ba49fe7-52b8-4700-993e-ed6b150ba1f5",
+                "nodeType": "screen",
+                "nodeId": "613adce8-1146-4fd1-85bd-d0745f71c53c"
+              },
+              {
+                "id": "10d31695-0133-458d-8fda-5c743f7043ae",
+                "rowId": "092d97e6-c20d-436c-b8bd-94a3fc46bfd7",
+                "colId": "2ba49fe7-52b8-4700-993e-ed6b150ba1f5",
+                "nodeType": "command",
+                "nodeId": "cf308497-5959-4d0d-bfb2-2f6f8c23b1a0"
+              },
+              {
+                "id": "449b1400-c19d-48fb-b1d0-ded5e6e41224",
+                "rowId": "eb4ee9ed-18f4-45ad-b23b-5810cc62d02f",
+                "colId": "2ba49fe7-52b8-4700-993e-ed6b150ba1f5"
+              },
+              {
+                "id": "a6007a7b-1af9-4d60-b608-8170aacf825a",
+                "rowId": "89912590-0042-44c4-a879-7f0f7af0a4bf",
+                "colId": "2ba49fe7-52b8-4700-993e-ed6b150ba1f5"
+              },
+              {
+                "id": "f47912e0-5f75-4cf3-819f-2f3d7383f4b1",
+                "rowId": "e24154e8-208e-4ba3-8884-fece910584a0",
+                "colId": "2ba49fe7-52b8-4700-993e-ed6b150ba1f5"
+              },
+              {
+                "id": "cd17ab9a-f830-43e5-a883-779a5186be54",
+                "rowId": "38973c9d-ef21-408b-a451-cc9a2334c154",
+                "colId": "2ba49fe7-52b8-4700-993e-ed6b150ba1f5",
+                "nodeType": "event",
+                "nodeId": "1f922d65-a85d-4579-a736-a53bca644fa2"
+              },
+              {
+                "id": "292ae5d4-3807-4ae3-8446-b4e5c83ebf7e",
+                "rowId": "1d351d1b-2b18-4179-8bd4-cad326ee9ff5",
+                "colId": "2ba49fe7-52b8-4700-993e-ed6b150ba1f5"
+              },
+              {
+                "id": "b7ac43b6-f8a2-4d01-ac3b-49c86101926d",
+                "rowId": "c8ed7932-08c7-4817-88af-679217926c7b",
+                "colId": "35e44d4a-1195-4d70-9400-3b592114fd4c"
+              },
+              {
+                "id": "44ce1607-0a66-4c89-b1fd-10f8654cc3d5",
+                "rowId": "092d97e6-c20d-436c-b8bd-94a3fc46bfd7",
+                "colId": "35e44d4a-1195-4d70-9400-3b592114fd4c"
+              },
+              {
+                "id": "f2399143-e30e-4475-9284-a4d8412badde",
+                "rowId": "eb4ee9ed-18f4-45ad-b23b-5810cc62d02f",
+                "colId": "35e44d4a-1195-4d70-9400-3b592114fd4c"
+              },
+              {
+                "id": "118f4f21-9117-47dd-9963-4993a35b9f0b",
+                "rowId": "89912590-0042-44c4-a879-7f0f7af0a4bf",
+                "colId": "35e44d4a-1195-4d70-9400-3b592114fd4c"
+              },
+              {
+                "id": "929431b7-24ad-46d7-92da-498cec170bc4",
+                "rowId": "e24154e8-208e-4ba3-8884-fece910584a0",
+                "colId": "35e44d4a-1195-4d70-9400-3b592114fd4c"
+              },
+              {
+                "id": "38b9efd4-1b2a-4be2-b492-448c8d0a96a7",
+                "rowId": "38973c9d-ef21-408b-a451-cc9a2334c154",
+                "colId": "35e44d4a-1195-4d70-9400-3b592114fd4c"
+              },
+              {
+                "id": "7cf8725c-f5f6-4d6a-b835-11b3cf297b0c",
+                "rowId": "1d351d1b-2b18-4179-8bd4-cad326ee9ff5",
+                "colId": "35e44d4a-1195-4d70-9400-3b592114fd4c"
+              }
+            ]
+          },
+          "title": "Federation Setup",
+          "modelContext": "a14c670a-cce7-4e7c-81d3-d713de36f17e"
+        }
+      },
+      "277aa55c-2a2d-464b-91eb-25917b65a524": {
+        "meta": {
+          "type": "SCREEN",
+          "title": "Create Federation",
+          "sketched": false,
+          "fields": [
+            {
+              "name": "description",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": false,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "String",
+              "cardinality": "Single",
+              "subfields": []
+            },
+            {
+              "name": "federationName",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": false,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "String",
+              "cardinality": "Single",
+              "subfields": []
+            },
+            {
+              "name": "governancePolicyId",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": false,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "UUID",
+              "cardinality": "Single",
+              "subfields": []
+            },
+            {
+              "name": "minimumParticipantCount",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": false,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "Int",
+              "cardinality": "Single",
+              "subfields": []
+            }
+          ],
+          "compact": true,
+          "context": "INTERNAL",
+          "createsAggregate": false,
+          "listElement": false,
+          "todoListElement": false
+        }
+      },
+      "1d5a92ac-38fe-453a-9635-0519d59b3cae": {
+        "meta": {
+          "type": "COMMAND",
+          "title": "Create Federation",
+          "fields": [
+            {
+              "name": "activateReason",
+              "optional": true,
+              "showAttributes": false,
+              "technicalAttribute": false,
+              "query": false,
+              "generated": true,
+              "edited": false,
+              "idAttribute": false,
+              "type": "String",
+              "cardinality": "Single",
+              "subfields": [],
+              "example": "Activated by default"
+            },
+            {
+              "name": "description",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": false,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "String",
+              "cardinality": "Single",
+              "subfields": [],
+              "example": "Cross hospital lung cancer federation"
+            },
+            {
+              "name": "federationId",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": true,
+              "query": false,
+              "generated": true,
+              "edited": false,
+              "idAttribute": true,
+              "type": "UUID",
+              "cardinality": "Single",
+              "subfields": []
+            },
+            {
+              "name": "federationName",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": false,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "String",
+              "cardinality": "Single",
+              "subfields": [],
+              "example": "Medical Imaging Alliance"
+            },
+            {
+              "name": "governancePolicyId",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": false,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "UUID",
+              "cardinality": "Single",
+              "subfields": []
+            },
+            {
+              "name": "minimumParticipantCount",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": false,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "Int",
+              "cardinality": "Single",
+              "subfields": [],
+              "example": "3"
+            },
+            {
+              "name": "status",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": true,
+              "query": false,
+              "generated": true,
+              "edited": false,
+              "idAttribute": false,
+              "type": "String",
+              "cardinality": "Single",
+              "subfields": [],
+              "example": "Activated"
+            },
+            {
+              "name": "suspendedReason",
+              "optional": true,
+              "showAttributes": false,
+              "technicalAttribute": false,
+              "query": false,
+              "generated": true,
+              "edited": false,
+              "idAttribute": false,
+              "type": "String",
+              "cardinality": "Single",
+              "subfields": [],
+              "example": "\"\""
+            }
+          ],
+          "compact": true,
+          "context": "INTERNAL",
+          "createsAggregate": false,
+          "listElement": false,
+          "todoListElement": false
+        }
+      },
+      "d530bf12-9901-424f-b33c-97b83c75f4f0": {
+        "meta": {
+          "type": "EVENT",
+          "title": "Federation Created",
+          "context": "INTERNAL",
+          "fields": [
+            {
+              "name": "activateReason",
+              "optional": true,
+              "showAttributes": false,
+              "technicalAttribute": false,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "String",
+              "cardinality": "Single",
+              "subfields": []
+            },
+            {
+              "name": "description",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": false,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "String",
+              "cardinality": "Single",
+              "subfields": [],
+              "example": "Cross hospital lung cancer federation"
+            },
+            {
+              "name": "federationId",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": true,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": true,
+              "type": "UUID",
+              "cardinality": "Single",
+              "subfields": []
+            },
+            {
+              "name": "federationName",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": false,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "String",
+              "cardinality": "Single",
+              "subfields": [],
+              "example": "Medical Imaging Alliance"
+            },
+            {
+              "name": "governancePolicyId",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": false,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "UUID",
+              "cardinality": "Single",
+              "subfields": []
+            },
+            {
+              "name": "minimumParticipantCount",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": false,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "Int",
+              "cardinality": "Single",
+              "subfields": [],
+              "example": "3"
+            },
+            {
+              "name": "status",
+              "example": "Activated",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": false,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "String",
+              "cardinality": "Single",
+              "subfields": []
+            },
+            {
+              "name": "suspendedReason",
+              "example": "\"\"",
+              "optional": true,
+              "showAttributes": false,
+              "technicalAttribute": false,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "String",
+              "cardinality": "Single",
+              "subfields": []
+            }
+          ],
+          "compact": true,
+          "createsAggregate": false,
+          "listElement": false,
+          "todoListElement": false
+        }
+      },
+      "d8c0e30d-52a7-41f8-86a0-df5a9b5f8793": {
+        "meta": {
+          "type": "SLICE_BORDER",
+          "title": "Create Federation"
+        }
+      },
+      "9ed09729-fb1b-498f-9203-7346bf05acf9": {
+        "meta": {
+          "type": "READMODEL",
+          "title": "Federations",
+          "fields": [
+            {
+              "name": "activateReason",
+              "optional": true,
+              "showAttributes": false,
+              "technicalAttribute": false,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "String",
+              "cardinality": "Single",
+              "subfields": []
+            },
+            {
+              "name": "description",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": false,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "String",
+              "cardinality": "Single",
+              "subfields": [],
+              "example": "Cross hospital lung cancer federation"
+            },
+            {
+              "name": "federationId",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": true,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": true,
+              "type": "UUID",
+              "cardinality": "Single",
+              "subfields": []
+            },
+            {
+              "name": "federationName",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": false,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "String",
+              "cardinality": "Single",
+              "subfields": [],
+              "example": "Medical Imaging Alliance"
+            },
+            {
+              "name": "governancePolicyId",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": false,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "UUID",
+              "cardinality": "Single",
+              "subfields": []
+            },
+            {
+              "name": "minimumParticipantCount",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": false,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "Int",
+              "cardinality": "Single",
+              "subfields": [],
+              "example": "3"
+            },
+            {
+              "name": "status",
+              "example": "Activated",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": false,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "String",
+              "cardinality": "Single",
+              "subfields": []
+            },
+            {
+              "name": "suspendedReason",
+              "example": "\"\"",
+              "optional": true,
+              "showAttributes": false,
+              "technicalAttribute": false,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "String",
+              "cardinality": "Single",
+              "subfields": []
+            }
+          ],
+          "compact": true,
+          "context": "INTERNAL",
+          "createsAggregate": false,
+          "listElement": true,
+          "todoListElement": false
+        }
+      },
+      "956b839a-6e9f-483d-8df7-329fa9361164": {
+        "meta": {
+          "type": "SCREEN",
+          "title": "Federation Overview",
+          "sketched": false,
+          "fields": [
+            {
+              "name": "activateReason",
+              "optional": true,
+              "showAttributes": false,
+              "technicalAttribute": false,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "String",
+              "cardinality": "Single",
+              "subfields": []
+            },
+            {
+              "name": "description",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": false,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "String",
+              "cardinality": "Single",
+              "subfields": [],
+              "example": "Cross hospital lung cancer federation"
+            },
+            {
+              "name": "federationId",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": true,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": true,
+              "type": "UUID",
+              "cardinality": "Single",
+              "subfields": []
+            },
+            {
+              "name": "federationName",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": false,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "String",
+              "cardinality": "Single",
+              "subfields": [],
+              "example": "Medical Imaging Alliance"
+            },
+            {
+              "name": "governancePolicyId",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": false,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "UUID",
+              "cardinality": "Single",
+              "subfields": []
+            },
+            {
+              "name": "minimumParticipantCount",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": false,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "Int",
+              "cardinality": "Single",
+              "subfields": [],
+              "example": "3"
+            },
+            {
+              "name": "status",
+              "example": "Activated",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": false,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "String",
+              "cardinality": "Single",
+              "subfields": []
+            },
+            {
+              "name": "suspendedReason",
+              "example": "\"\"",
+              "optional": true,
+              "showAttributes": false,
+              "technicalAttribute": false,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "String",
+              "cardinality": "Single",
+              "subfields": []
+            }
+          ],
+          "compact": true,
+          "context": "INTERNAL",
+          "createsAggregate": false,
+          "listElement": false,
+          "todoListElement": false
+        }
+      },
+      "ebad25ca-4977-453c-9e73-775d786febd7": {
+        "meta": {
+          "type": "SLICE_BORDER",
+          "title": "Federation Overview"
+        }
+      },
+      "90385f9a-efd7-4d90-aeb9-94dc77c02b40": {
+        "meta": {
+          "type": "SLICE_BORDER",
+          "title": "Activate Federation"
+        }
+      },
+      "ce4bfa4d-b05b-41f9-b886-a4c14ae204a1": {
+        "meta": {
+          "type": "SCREEN",
+          "title": "Activate Federation",
+          "sketched": false,
+          "fields": [
+            {
+              "name": "federationId",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": false,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "UUID",
+              "cardinality": "Single",
+              "subfields": []
+            },
+            {
+              "name": "reason",
+              "example": "Reuse the Federation",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": false,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "String",
+              "cardinality": "Single",
+              "subfields": []
+            }
+          ],
+          "compact": true,
+          "context": "INTERNAL",
+          "createsAggregate": false,
+          "listElement": false,
+          "todoListElement": false
+        }
+      },
+      "d5fa6661-91f5-4171-86c0-3cfad01bcecf": {
+        "meta": {
+          "type": "COMMAND",
+          "title": "Activate Federation",
+          "fields": [
+            {
+              "name": "activateFederationId",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": false,
+              "query": false,
+              "generated": true,
+              "edited": false,
+              "idAttribute": true,
+              "type": "UUID",
+              "cardinality": "Single",
+              "subfields": []
+            },
+            {
+              "name": "federationId",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": false,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "UUID",
+              "cardinality": "Single",
+              "subfields": []
+            },
+            {
+              "name": "reason",
+              "example": "Reuse the Federation",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": false,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "String",
+              "cardinality": "Single",
+              "subfields": []
+            }
+          ],
+          "compact": true,
+          "context": "INTERNAL",
+          "createsAggregate": false,
+          "listElement": false,
+          "todoListElement": false
+        }
+      },
+      "ae7d4815-f052-4745-a35e-5854ad5708bd": {
+        "meta": {
+          "type": "EVENT",
+          "title": "Federation Activated",
+          "context": "INTERNAL",
+          "fields": [
+            {
+              "name": "activateFederationId",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": false,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": true,
+              "type": "UUID",
+              "cardinality": "Single",
+              "subfields": []
+            },
+            {
+              "name": "federationId",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": false,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "UUID",
+              "cardinality": "Single",
+              "subfields": []
+            },
+            {
+              "name": "reason",
+              "example": "Reuse the Federation",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": false,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "String",
+              "cardinality": "Single",
+              "subfields": []
+            }
+          ],
+          "compact": true,
+          "createsAggregate": false,
+          "listElement": false,
+          "todoListElement": false
+        }
+      },
+      "71b608d4-0390-4d62-bd4d-ae376213b6b5": {
+        "meta": {
+          "type": "COMMAND",
+          "title": "Suspend Federation",
+          "fields": [
+            {
+              "name": "federationId",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": false,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "UUID",
+              "cardinality": "Single",
+              "subfields": []
+            },
+            {
+              "name": "reason",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": false,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "String",
+              "cardinality": "Single",
+              "subfields": []
+            },
+            {
+              "name": "suspendFederationId",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": true,
+              "query": false,
+              "generated": true,
+              "edited": false,
+              "idAttribute": true,
+              "type": "UUID",
+              "cardinality": "Single",
+              "subfields": []
+            }
+          ],
+          "compact": true,
+          "context": "INTERNAL",
+          "createsAggregate": false,
+          "listElement": false,
+          "todoListElement": false
+        }
+      },
+      "9067cb44-ee71-4498-b7e1-37538dae233f": {
+        "meta": {
+          "type": "SCREEN",
+          "title": "Suspend Federation",
+          "sketched": false,
+          "fields": [
+            {
+              "name": "federationId",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": false,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "UUID",
+              "cardinality": "Single",
+              "subfields": []
+            },
+            {
+              "name": "reason",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": false,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "String",
+              "cardinality": "Single",
+              "subfields": []
+            },
+            {
+              "name": "suspendFederationId",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": true,
+              "query": false,
+              "generated": true,
+              "edited": false,
+              "idAttribute": true,
+              "type": "UUID",
+              "cardinality": "Single",
+              "subfields": []
+            }
+          ],
+          "compact": true,
+          "context": "INTERNAL",
+          "createsAggregate": false,
+          "listElement": false,
+          "todoListElement": false
+        }
+      },
+      "63d030e6-1321-43c2-84d4-72a557e193f5": {
+        "meta": {
+          "type": "SLICE_BORDER",
+          "title": "Suspend Federation"
+        }
+      },
+      "8155bf2a-168a-4507-b841-43c8244ead50": {
+        "meta": {
+          "type": "EVENT",
+          "title": "Federation Suspended",
+          "context": "INTERNAL",
+          "fields": [
+            {
+              "name": "federationId",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": false,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "UUID",
+              "cardinality": "Single",
+              "subfields": []
+            },
+            {
+              "name": "reason",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": false,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "String",
+              "cardinality": "Single",
+              "subfields": [],
+              "mapping": "suspendReason",
+              "example": "Suspend the Federation"
+            },
+            {
+              "name": "suspendFederationId",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": true,
+              "query": false,
+              "generated": true,
+              "edited": false,
+              "idAttribute": true,
+              "type": "UUID",
+              "cardinality": "Single",
+              "subfields": []
+            }
+          ],
+          "compact": true,
+          "createsAggregate": false,
+          "listElement": false,
+          "todoListElement": false
+        }
+      },
+      "2e40f98a-ed64-4ea2-9b07-e1e6e98d585a": {
+        "meta": {
+          "type": "SLICE_BORDER",
+          "title": "Register Organization"
+        }
+      },
+      "1cf5ed3f-1830-4c6d-aed5-238dc5177c34": {
+        "meta": {
+          "type": "SCREEN",
+          "title": "Register Organization",
+          "sketched": false,
+          "fields": [
+            {
+              "name": "contactEmail",
+              "example": "shenqi@example.com",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": false,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "String",
+              "cardinality": "Single",
+              "subfields": []
+            },
+            {
+              "name": "organizationName",
+              "example": "神奇",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": false,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "String",
+              "cardinality": "Single",
+              "subfields": []
+            },
+            {
+              "name": "organizationType",
+              "example": "HOSPITAL",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": false,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "String",
+              "cardinality": "Single",
+              "subfields": []
+            }
+          ],
+          "compact": true,
+          "context": "INTERNAL",
+          "createsAggregate": false,
+          "listElement": false,
+          "todoListElement": false
+        }
+      },
+      "a87dde6c-0a64-4560-8a59-587cf9025336": {
+        "meta": {
+          "type": "COMMAND",
+          "title": "Register Organization",
+          "fields": [
+            {
+              "name": "contactEmail",
+              "example": "shenqi@example.com",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": false,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "String",
+              "cardinality": "Single",
+              "subfields": []
+            },
+            {
+              "name": "organizationId",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": true,
+              "query": false,
+              "generated": true,
+              "edited": false,
+              "idAttribute": true,
+              "type": "UUID",
+              "cardinality": "Single",
+              "subfields": []
+            },
+            {
+              "name": "organizationName",
+              "example": "神奇",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": false,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "String",
+              "cardinality": "Single",
+              "subfields": []
+            },
+            {
+              "name": "organizationType",
+              "example": "HOSPITAL",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": false,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "String",
+              "cardinality": "Single",
+              "subfields": []
+            },
+            {
+              "name": "status",
+              "example": "DRAFT",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": true,
+              "query": false,
+              "generated": true,
+              "edited": false,
+              "idAttribute": false,
+              "type": "String",
+              "cardinality": "Single",
+              "subfields": []
+            },
+            {
+              "name": "verifyOrganizationIdentityReason",
+              "optional": true,
+              "showAttributes": false,
+              "technicalAttribute": false,
+              "query": false,
+              "generated": true,
+              "edited": false,
+              "idAttribute": false,
+              "type": "String",
+              "cardinality": "Single",
+              "subfields": []
+            }
+          ],
+          "compact": true,
+          "context": "INTERNAL",
+          "createsAggregate": false,
+          "listElement": false,
+          "todoListElement": false
+        }
+      },
+      "cdf9d15c-4eec-48d3-90d6-d150a6d36174": {
+        "meta": {
+          "type": "EVENT",
+          "title": "Organization Registered",
+          "context": "INTERNAL",
+          "fields": [
+            {
+              "name": "contactEmail",
+              "example": "shenqi@example.com",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": false,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "String",
+              "cardinality": "Single",
+              "subfields": []
+            },
+            {
+              "name": "organizationId",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": true,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": true,
+              "type": "UUID",
+              "cardinality": "Single",
+              "subfields": []
+            },
+            {
+              "name": "organizationName",
+              "example": "神奇",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": false,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "String",
+              "cardinality": "Single",
+              "subfields": []
+            },
+            {
+              "name": "organizationType",
+              "example": "HOSPITAL",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": false,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "String",
+              "cardinality": "Single",
+              "subfields": []
+            },
+            {
+              "name": "status",
+              "example": "DRAFT",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": true,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "String",
+              "cardinality": "Single",
+              "subfields": []
+            },
+            {
+              "name": "verifyOrganizationIdentityReason",
+              "optional": true,
+              "showAttributes": false,
+              "technicalAttribute": false,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "String",
+              "cardinality": "Single",
+              "subfields": []
+            }
+          ],
+          "compact": true,
+          "createsAggregate": false,
+          "listElement": false,
+          "todoListElement": false
+        }
+      },
+      "e2b61e3a-c04f-441c-9b82-24b3af3d430d": {
+        "meta": {
+          "type": "READMODEL",
+          "title": "Organizations",
+          "fields": [
+            {
+              "name": "contactEmail",
+              "example": "shenqi@example.com",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": false,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "String",
+              "cardinality": "Single",
+              "subfields": []
+            },
+            {
+              "name": "organizationId",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": true,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": true,
+              "type": "UUID",
+              "cardinality": "Single",
+              "subfields": []
+            },
+            {
+              "name": "organizationName",
+              "example": "神奇",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": false,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "String",
+              "cardinality": "Single",
+              "subfields": []
+            },
+            {
+              "name": "organizationType",
+              "example": "HOSPITAL",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": false,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "String",
+              "cardinality": "Single",
+              "subfields": []
+            },
+            {
+              "name": "status",
+              "example": "DRAFT",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": true,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "String",
+              "cardinality": "Single",
+              "subfields": []
+            },
+            {
+              "name": "verifyOrganizationIdentityReason",
+              "optional": true,
+              "showAttributes": false,
+              "technicalAttribute": false,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "String",
+              "cardinality": "Single",
+              "subfields": []
+            }
+          ],
+          "compact": true,
+          "context": "INTERNAL",
+          "createsAggregate": false,
+          "listElement": true,
+          "todoListElement": false
+        }
+      },
+      "3d66e3ee-d0d5-4eb3-b06e-5f1b07ce5253": {
+        "meta": {
+          "type": "SLICE_BORDER",
+          "title": "Organization Overvieww"
+        }
+      },
+      "5348ae61-51e5-4cb9-ba43-275e53a1161c": {
+        "meta": {
+          "type": "SCREEN",
+          "title": "Organizations",
+          "sketched": false,
+          "fields": [
+            {
+              "name": "contactEmail",
+              "example": "shenqi@example.com",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": false,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "String",
+              "cardinality": "Single",
+              "subfields": []
+            },
+            {
+              "name": "organizationId",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": true,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": true,
+              "type": "UUID",
+              "cardinality": "Single",
+              "subfields": []
+            },
+            {
+              "name": "organizationName",
+              "example": "神奇",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": false,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "String",
+              "cardinality": "Single",
+              "subfields": []
+            },
+            {
+              "name": "organizationType",
+              "example": "HOSPITAL",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": false,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "String",
+              "cardinality": "Single",
+              "subfields": []
+            },
+            {
+              "name": "status",
+              "example": "DRAFT",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": true,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "String",
+              "cardinality": "Single",
+              "subfields": []
+            },
+            {
+              "name": "verifyOrganizationIdentityReason",
+              "optional": true,
+              "showAttributes": false,
+              "technicalAttribute": false,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "String",
+              "cardinality": "Single",
+              "subfields": []
+            }
+          ],
+          "compact": true,
+          "context": "INTERNAL",
+          "createsAggregate": false,
+          "listElement": false,
+          "todoListElement": false
+        }
+      },
+      "922d0ce6-af30-49d6-b4ba-5ce73953ed41": {
+        "meta": {
+          "type": "SCREEN",
+          "title": "Verify Organization Identity",
+          "sketched": false,
+          "fields": [
+            {
+              "name": "organizationId",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": true,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "UUID",
+              "cardinality": "Single",
+              "subfields": []
+            },
+            {
+              "name": "reason",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": false,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "String",
+              "cardinality": "Single",
+              "subfields": [],
+              "mapping": "verifyOrganizationIdentityReason"
+            }
+          ],
+          "compact": true,
+          "context": "INTERNAL",
+          "createsAggregate": false,
+          "listElement": false,
+          "todoListElement": false
+        }
+      },
+      "784e4666-f7a3-4545-8f36-7c7d80bada59": {
+        "meta": {
+          "type": "COMMAND",
+          "title": "Verify Organization Identity",
+          "fields": [
+            {
+              "name": "organizationId",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": true,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "UUID",
+              "cardinality": "Single",
+              "subfields": []
+            },
+            {
+              "name": "reason",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": false,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "String",
+              "cardinality": "Single",
+              "subfields": []
+            },
+            {
+              "name": "status",
+              "example": "VERIFIED",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": true,
+              "query": false,
+              "generated": true,
+              "edited": false,
+              "idAttribute": false,
+              "type": "String",
+              "cardinality": "Single",
+              "subfields": []
+            },
+            {
+              "name": "verifyOrganizationIdentityId",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": true,
+              "query": false,
+              "generated": true,
+              "edited": false,
+              "idAttribute": true,
+              "type": "UUID",
+              "cardinality": "Single",
+              "subfields": []
+            }
+          ],
+          "compact": true,
+          "context": "INTERNAL",
+          "createsAggregate": false,
+          "listElement": false,
+          "todoListElement": false
+        }
+      },
+      "0af18b77-ce77-43e7-b376-ef0c2395045a": {
+        "meta": {
+          "type": "EVENT",
+          "title": "Organization Identity Verified",
+          "context": "INTERNAL",
+          "fields": [
+            {
+              "name": "organizationId",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": true,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "UUID",
+              "cardinality": "Single",
+              "subfields": []
+            },
+            {
+              "name": "reason",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": false,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "String",
+              "cardinality": "Single",
+              "subfields": [],
+              "mapping": "verifyOrganizationIdentityReason"
+            },
+            {
+              "name": "verifyOrganizationIdentityId",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": true,
+              "query": false,
+              "generated": true,
+              "edited": false,
+              "idAttribute": true,
+              "type": "UUID",
+              "cardinality": "Single",
+              "subfields": []
+            },
+            {
+              "name": "status",
+              "example": "VERIFIED",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": true,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "String",
+              "cardinality": "Single",
+              "subfields": []
+            }
+          ],
+          "compact": true,
+          "createsAggregate": false,
+          "listElement": false,
+          "todoListElement": false
+        }
+      },
+      "414c2f18-65c5-42eb-b39e-38b36fb64999": {
+        "meta": {
+          "type": "SLICE_BORDER",
+          "title": "Verify Organization Identity"
+        }
+      },
+      "bc692409-f48e-4b11-b2e1-4db0bbba484c": {
+        "meta": {
+          "type": "SCREEN",
+          "title": "Invite Organization",
+          "sketched": false,
+          "fields": [
+            {
+              "name": "federationId",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": false,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "UUID",
+              "cardinality": "Single",
+              "subfields": []
+            },
+            {
+              "name": "organizationId",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": false,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "UUID",
+              "cardinality": "Single",
+              "subfields": []
+            }
+          ],
+          "compact": true,
+          "context": "INTERNAL",
+          "createsAggregate": false,
+          "listElement": false,
+          "todoListElement": false
+        }
+      },
+      "1c8f1b94-4a20-4b59-8b8b-4549a43ac67d": {
+        "meta": {
+          "type": "SLICE_BORDER",
+          "title": "Invite Organization"
+        }
+      },
+      "d210a12c-aa19-4e2c-aa12-c6bcd49ec4fc": {
+        "meta": {
+          "type": "COMMAND",
+          "title": "Invite Organization",
+          "fields": [
+            {
+              "name": "federationId",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": true,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "UUID",
+              "cardinality": "Single",
+              "subfields": []
+            },
+            {
+              "name": "membershipId",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": true,
+              "query": false,
+              "generated": true,
+              "edited": false,
+              "idAttribute": true,
+              "type": "UUID",
+              "cardinality": "Single",
+              "subfields": []
+            },
+            {
+              "name": "organizationId",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": true,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "UUID",
+              "cardinality": "Single",
+              "subfields": []
+            },
+            {
+              "name": "status",
+              "example": "DRAFT",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": true,
+              "query": false,
+              "generated": true,
+              "edited": false,
+              "idAttribute": false,
+              "type": "String",
+              "cardinality": "Single",
+              "subfields": []
+            }
+          ],
+          "compact": true,
+          "context": "INTERNAL",
+          "createsAggregate": false,
+          "listElement": false,
+          "todoListElement": false
+        }
+      },
+      "4f4f7e7f-8d60-404f-b7a4-51573d816dfa": {
+        "meta": {
+          "type": "EVENT",
+          "title": "Organization Invited",
+          "context": "INTERNAL",
+          "fields": [
+            {
+              "name": "federationId",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": true,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "UUID",
+              "cardinality": "Single",
+              "subfields": []
+            },
+            {
+              "name": "membershipId",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": true,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": true,
+              "type": "UUID",
+              "cardinality": "Single",
+              "subfields": []
+            },
+            {
+              "name": "organizationId",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": true,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "UUID",
+              "cardinality": "Single",
+              "subfields": []
+            },
+            {
+              "name": "status",
+              "example": "DRAFT",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": false,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "String",
+              "cardinality": "Single",
+              "subfields": []
+            }
+          ],
+          "compact": true,
+          "createsAggregate": false,
+          "listElement": false,
+          "todoListElement": false
+        }
+      },
+      "94693f30-6ffe-4e2c-b297-e6b561440de5": {
+        "meta": {
+          "type": "SCREEN",
+          "title": "Memberships",
+          "sketched": false,
+          "fields": [
+            {
+              "name": "federationId",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": true,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "UUID",
+              "cardinality": "Single",
+              "subfields": []
+            },
+            {
+              "name": "membershipId",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": true,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": true,
+              "type": "UUID",
+              "cardinality": "Single",
+              "subfields": []
+            },
+            {
+              "name": "organizationId",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": true,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "UUID",
+              "cardinality": "Single",
+              "subfields": []
+            },
+            {
+              "name": "status",
+              "example": "DRAFT",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": false,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "String",
+              "cardinality": "Single",
+              "subfields": []
+            }
+          ],
+          "compact": true,
+          "context": "INTERNAL",
+          "createsAggregate": false,
+          "listElement": false,
+          "todoListElement": false
+        }
+      },
+      "edd03ad2-6269-4844-9ec4-834498493fda": {
+        "meta": {
+          "type": "READMODEL",
+          "title": "Memberships",
+          "fields": [
+            {
+              "name": "federationId",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": true,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "UUID",
+              "cardinality": "Single",
+              "subfields": []
+            },
+            {
+              "name": "membershipId",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": true,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": true,
+              "type": "UUID",
+              "cardinality": "Single",
+              "subfields": []
+            },
+            {
+              "name": "organizationId",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": true,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "UUID",
+              "cardinality": "Single",
+              "subfields": []
+            },
+            {
+              "name": "status",
+              "example": "DRAFT",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": false,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "String",
+              "cardinality": "Single",
+              "subfields": []
+            }
+          ],
+          "compact": true,
+          "context": "INTERNAL",
+          "createsAggregate": false,
+          "listElement": true,
+          "todoListElement": false
+        }
+      },
+      "200a10f0-81db-4e6c-a165-8559d8edd489": {
+        "meta": {
+          "type": "SLICE_BORDER",
+          "title": "Membership Overview"
+        }
+      },
+      "d734ca91-5d15-4fee-b991-09fe7506ce05": {
+        "meta": {
+          "type": "SCREEN",
+          "title": "Approve Membership",
+          "sketched": false,
+          "fields": [],
+          "compact": true,
+          "context": "INTERNAL",
+          "createsAggregate": false,
+          "listElement": false,
+          "todoListElement": false
+        }
+      },
+      "72830eb1-1d31-4c8d-be58-f4f9e0bf79ac": {
+        "meta": {
+          "type": "SLICE_BORDER",
+          "title": "Approve Membership"
+        }
+      },
+      "fb00644a-ab14-4386-aba8-38210fd9ce15": {
+        "meta": {
+          "type": "COMMAND",
+          "title": "Approve Membership",
+          "fields": [
+            {
+              "name": "approveMembershipId",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": true,
+              "query": false,
+              "generated": true,
+              "edited": false,
+              "idAttribute": true,
+              "type": "UUID",
+              "cardinality": "Single",
+              "subfields": []
+            },
+            {
+              "name": "membershipId",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": true,
+              "query": false,
+              "generated": true,
+              "edited": false,
+              "idAttribute": true,
+              "type": "UUID",
+              "cardinality": "Single",
+              "subfields": []
+            },
+            {
+              "name": "status",
+              "example": "APPROVED",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": false,
+              "query": false,
+              "generated": true,
+              "edited": false,
+              "idAttribute": false,
+              "type": "String",
+              "cardinality": "Single",
+              "subfields": []
+            }
+          ],
+          "compact": true,
+          "context": "INTERNAL",
+          "createsAggregate": false,
+          "listElement": false,
+          "todoListElement": false
+        }
+      },
+      "9844b9cd-9d8e-40cb-b7da-5686fc0d14be": {
+        "meta": {
+          "type": "EVENT",
+          "title": "Membership Approved",
+          "context": "INTERNAL",
+          "fields": [
+            {
+              "name": "approveMembershipId",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": true,
+              "query": false,
+              "generated": true,
+              "edited": false,
+              "idAttribute": true,
+              "type": "UUID",
+              "cardinality": "Single",
+              "subfields": []
+            },
+            {
+              "name": "membershipId",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": true,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "UUID",
+              "cardinality": "Single",
+              "subfields": []
+            },
+            {
+              "name": "status",
+              "example": "APPROVED",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": false,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "String",
+              "cardinality": "Single",
+              "subfields": []
+            }
+          ],
+          "compact": true,
+          "createsAggregate": false,
+          "listElement": false,
+          "todoListElement": false
+        }
+      },
+      "b069620c-f7e2-457d-a59a-af920db15e98": {
+        "meta": {
+          "type": "SLICE_BORDER",
+          "title": "Suspend Membership"
+        }
+      },
+      "6032099f-ac00-4500-822b-7b602a64f6a5": {
+        "meta": {
+          "type": "SCREEN",
+          "title": "Suspend Membership",
+          "sketched": false,
+          "fields": [
+            {
+              "name": "suspendMembershipId",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": true,
+              "query": false,
+              "generated": true,
+              "edited": false,
+              "idAttribute": true,
+              "type": "UUID",
+              "cardinality": "Single",
+              "subfields": []
+            },
+            {
+              "name": "membershipId",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": true,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "UUID",
+              "cardinality": "Single",
+              "subfields": []
+            },
+            {
+              "name": "status",
+              "example": "SUSPENDED",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": true,
+              "query": false,
+              "generated": true,
+              "edited": false,
+              "idAttribute": false,
+              "type": "String",
+              "cardinality": "Single",
+              "subfields": []
+            }
+          ],
+          "compact": true,
+          "context": "INTERNAL",
+          "createsAggregate": false,
+          "listElement": false,
+          "todoListElement": false
+        }
+      },
+      "4edfbae5-fc3b-4c41-8da9-4b7e1743e7ac": {
+        "meta": {
+          "type": "COMMAND",
+          "title": "Suspend Membership",
+          "fields": [
+            {
+              "name": "membershipId",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": true,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "UUID",
+              "cardinality": "Single",
+              "subfields": []
+            },
+            {
+              "name": "status",
+              "example": "SUSPENDED",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": true,
+              "query": false,
+              "generated": true,
+              "edited": false,
+              "idAttribute": false,
+              "type": "String",
+              "cardinality": "Single",
+              "subfields": []
+            },
+            {
+              "name": "suspendMembershipId",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": true,
+              "query": false,
+              "generated": true,
+              "edited": false,
+              "idAttribute": true,
+              "type": "UUID",
+              "cardinality": "Single",
+              "subfields": []
+            }
+          ],
+          "compact": true,
+          "context": "INTERNAL",
+          "createsAggregate": false,
+          "listElement": false,
+          "todoListElement": false
+        }
+      },
+      "34a3787f-5e00-49d5-b274-23295fb86686": {
+        "meta": {
+          "type": "EVENT",
+          "title": "Membership Suspended",
+          "context": "INTERNAL",
+          "fields": [
+            {
+              "name": "membershipId",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": true,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "UUID",
+              "cardinality": "Single",
+              "subfields": []
+            },
+            {
+              "name": "status",
+              "example": "SUSPENDED",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": true,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "String",
+              "cardinality": "Single",
+              "subfields": []
+            },
+            {
+              "name": "suspendMembershipId",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": true,
+              "query": false,
+              "generated": true,
+              "edited": false,
+              "idAttribute": true,
+              "type": "UUID",
+              "cardinality": "Single",
+              "subfields": []
+            }
+          ],
+          "compact": true,
+          "createsAggregate": false,
+          "listElement": false,
+          "todoListElement": false
+        }
+      },
+      "b1a51d8f-b476-4ec3-84d4-492d9e6542b9": {
+        "meta": {
+          "type": "SLICE_BORDER",
+          "title": "Activate Membership"
+        }
+      },
+      "ba7f096b-ff89-4610-b57e-1ca6bbc032c8": {
+        "meta": {
+          "type": "SCREEN",
+          "title": "Activate Membership",
+          "sketched": false,
+          "fields": [
+            {
+              "name": "activateMembershipId",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": true,
+              "query": false,
+              "generated": true,
+              "edited": false,
+              "idAttribute": true,
+              "type": "UUID",
+              "cardinality": "Single",
+              "subfields": []
+            },
+            {
+              "name": "membershipId",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": false,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "UUID",
+              "cardinality": "Single",
+              "subfields": []
+            },
+            {
+              "name": "status",
+              "example": "ACTIVATED",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": true,
+              "query": false,
+              "generated": true,
+              "edited": false,
+              "idAttribute": false,
+              "type": "String",
+              "cardinality": "Single",
+              "subfields": []
+            }
+          ],
+          "compact": true,
+          "context": "INTERNAL",
+          "createsAggregate": false,
+          "listElement": false,
+          "todoListElement": false
+        }
+      },
+      "244d248c-9479-4b30-9ee6-f0e314da9c05": {
+        "meta": {
+          "type": "COMMAND",
+          "title": "Activate Membership",
+          "fields": [
+            {
+              "name": "activateMembershipId",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": true,
+              "query": false,
+              "generated": true,
+              "edited": false,
+              "idAttribute": true,
+              "type": "UUID",
+              "cardinality": "Single",
+              "subfields": []
+            },
+            {
+              "name": "membershipId",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": false,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "UUID",
+              "cardinality": "Single",
+              "subfields": []
+            },
+            {
+              "name": "status",
+              "example": "ACTIVATED",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": true,
+              "query": false,
+              "generated": true,
+              "edited": false,
+              "idAttribute": false,
+              "type": "String",
+              "cardinality": "Single",
+              "subfields": []
+            }
+          ],
+          "compact": true,
+          "context": "INTERNAL",
+          "createsAggregate": false,
+          "listElement": false,
+          "todoListElement": false
+        }
+      },
+      "a6d1693b-7784-4dfa-8aa1-e730bd044ee0": {
+        "meta": {
+          "type": "EVENT",
+          "title": "Membership Activated",
+          "context": "INTERNAL",
+          "fields": [
+            {
+              "name": "activateMembershipId",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": true,
+              "query": false,
+              "generated": true,
+              "edited": false,
+              "idAttribute": true,
+              "type": "UUID",
+              "cardinality": "Single",
+              "subfields": []
+            },
+            {
+              "name": "membershipId",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": false,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "UUID",
+              "cardinality": "Single",
+              "subfields": []
+            },
+            {
+              "name": "status",
+              "example": "ACTIVATED",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": true,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "String",
+              "cardinality": "Single",
+              "subfields": []
+            }
+          ],
+          "compact": true,
+          "createsAggregate": false,
+          "listElement": false,
+          "todoListElement": false
+        }
+      },
+      "c2aa5819-b288-48b6-9b18-de71f3e691d3": {
+        "meta": {
+          "type": "SLICE_BORDER",
+          "title": "Register Node"
+        }
+      },
+      "53f302a5-804c-4675-bc56-27b83edfc484": {
+        "meta": {
+          "type": "SCREEN",
+          "title": "Register Node",
+          "sketched": false,
+          "fields": [
+            {
+              "name": "nodeId",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": true,
+              "query": false,
+              "generated": true,
+              "edited": false,
+              "idAttribute": true,
+              "type": "UUID",
+              "cardinality": "Single",
+              "subfields": []
+            },
+            {
+              "name": "organizationId",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": true,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "UUID",
+              "cardinality": "Single",
+              "subfields": []
+            },
+            {
+              "name": "nodeType",
+              "example": "TRAINING_NODE",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": false,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "String",
+              "cardinality": "Single",
+              "subfields": []
+            },
+            {
+              "name": "nodeName",
+              "example": "Hospital GPU Cluster",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": false,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "String",
+              "cardinality": "Single",
+              "subfields": []
+            },
+            {
+              "name": "hardwareProfile",
+              "optional": false,
+              "showAttributes": true,
+              "technicalAttribute": false,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "Custom",
+              "cardinality": "Single",
+              "subfields": [
+                {
+                  "name": "cpu",
+                  "example": "32-core",
+                  "optional": false,
+                  "showAttributes": false,
+                  "technicalAttribute": false,
+                  "query": false,
+                  "generated": false,
+                  "edited": false,
+                  "idAttribute": false,
+                  "type": "String",
+                  "cardinality": "Single"
+                }
+              ]
+            },
+            {
+              "name": "runtimeProfile",
+              "optional": false,
+              "showAttributes": true,
+              "technicalAttribute": false,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "Custom",
+              "cardinality": "Single",
+              "subfields": [
+                {
+                  "name": "os",
+                  "example": "Ubuntu 24.04",
+                  "optional": false,
+                  "showAttributes": false,
+                  "technicalAttribute": false,
+                  "query": false,
+                  "generated": false,
+                  "edited": false,
+                  "idAttribute": false,
+                  "type": "String",
+                  "cardinality": "Single"
+                }
+              ]
+            }
+          ],
+          "compact": true,
+          "context": "INTERNAL",
+          "createsAggregate": false,
+          "listElement": false,
+          "todoListElement": false
+        }
+      },
+      "9c206ee6-e35c-4f6c-b5eb-0f2dab209284": {
+        "meta": {
+          "type": "COMMAND",
+          "title": "Register Node",
+          "fields": [
+            {
+              "name": "hardwareProfile",
+              "optional": false,
+              "showAttributes": true,
+              "technicalAttribute": false,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "Custom",
+              "cardinality": "Single",
+              "subfields": [
+                {
+                  "name": "cpu",
+                  "example": "32-core",
+                  "optional": false,
+                  "showAttributes": false,
+                  "technicalAttribute": false,
+                  "query": false,
+                  "generated": false,
+                  "edited": false,
+                  "idAttribute": false,
+                  "type": "String",
+                  "cardinality": "Single"
+                }
+              ]
+            },
+            {
+              "name": "nodeId",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": true,
+              "query": false,
+              "generated": true,
+              "edited": false,
+              "idAttribute": true,
+              "type": "UUID",
+              "cardinality": "Single",
+              "subfields": []
+            },
+            {
+              "name": "nodeName",
+              "example": "Hospital GPU Cluster",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": false,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "String",
+              "cardinality": "Single",
+              "subfields": []
+            },
+            {
+              "name": "nodeType",
+              "example": "TRAINING_NODE",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": false,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "String",
+              "cardinality": "Single",
+              "subfields": []
+            },
+            {
+              "name": "organizationId",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": true,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "UUID",
+              "cardinality": "Single",
+              "subfields": []
+            },
+            {
+              "name": "runtimeProfile",
+              "optional": false,
+              "showAttributes": true,
+              "technicalAttribute": false,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "Custom",
+              "cardinality": "Single",
+              "subfields": [
+                {
+                  "name": "os",
+                  "example": "Ubuntu 24.04",
+                  "optional": false,
+                  "showAttributes": false,
+                  "technicalAttribute": false,
+                  "query": false,
+                  "generated": false,
+                  "edited": false,
+                  "idAttribute": false,
+                  "type": "String",
+                  "cardinality": "Single"
+                }
+              ]
+            },
+            {
+              "name": "status",
+              "example": "DRAFT",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": true,
+              "query": false,
+              "generated": true,
+              "edited": false,
+              "idAttribute": false,
+              "type": "String",
+              "cardinality": "Single",
+              "subfields": []
+            }
+          ],
+          "compact": true,
+          "context": "INTERNAL",
+          "createsAggregate": false,
+          "listElement": false,
+          "todoListElement": false
+        }
+      },
+      "d75601f4-4621-4996-9bb8-e7a2fe5b0bb5": {
+        "meta": {
+          "type": "EVENT",
+          "title": "Node Registered",
+          "context": "INTERNAL",
+          "fields": [
+            {
+              "name": "hardwareProfile",
+              "optional": false,
+              "showAttributes": true,
+              "technicalAttribute": false,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "Custom",
+              "cardinality": "Single",
+              "subfields": [
+                {
+                  "name": "cpu",
+                  "example": "32-core",
+                  "optional": false,
+                  "showAttributes": false,
+                  "technicalAttribute": false,
+                  "query": false,
+                  "generated": false,
+                  "edited": false,
+                  "idAttribute": false,
+                  "type": "String",
+                  "cardinality": "Single"
+                }
+              ]
+            },
+            {
+              "name": "nodeId",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": true,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": true,
+              "type": "UUID",
+              "cardinality": "Single",
+              "subfields": []
+            },
+            {
+              "name": "nodeName",
+              "example": "Hospital GPU Cluster",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": false,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "String",
+              "cardinality": "Single",
+              "subfields": []
+            },
+            {
+              "name": "nodeType",
+              "example": "TRAINING_NODE",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": false,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "String",
+              "cardinality": "Single",
+              "subfields": []
+            },
+            {
+              "name": "organizationId",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": true,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "UUID",
+              "cardinality": "Single",
+              "subfields": []
+            },
+            {
+              "name": "runtimeProfile",
+              "optional": false,
+              "showAttributes": true,
+              "technicalAttribute": false,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "Custom",
+              "cardinality": "Single",
+              "subfields": [
+                {
+                  "name": "os",
+                  "example": "Ubuntu 24.04",
+                  "optional": false,
+                  "showAttributes": false,
+                  "technicalAttribute": false,
+                  "query": false,
+                  "generated": false,
+                  "edited": false,
+                  "idAttribute": false,
+                  "type": "String",
+                  "cardinality": "Single"
+                }
+              ]
+            },
+            {
+              "name": "status",
+              "example": "DRAFT",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": false,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "String",
+              "cardinality": "Single",
+              "subfields": []
+            }
+          ],
+          "compact": true,
+          "createsAggregate": false,
+          "listElement": false,
+          "todoListElement": false
+        }
+      },
+      "ecdb049c-1c4d-41d8-a8fb-3e24ef90fa0e": {
+        "meta": {
+          "type": "SCREEN",
+          "title": "Nodes",
+          "sketched": false,
+          "fields": [
+            {
+              "name": "hardwareProfile",
+              "optional": false,
+              "showAttributes": true,
+              "technicalAttribute": false,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "Custom",
+              "cardinality": "Single",
+              "subfields": [
+                {
+                  "name": "cpu",
+                  "example": "32-core",
+                  "optional": false,
+                  "showAttributes": false,
+                  "technicalAttribute": false,
+                  "query": false,
+                  "generated": false,
+                  "edited": false,
+                  "idAttribute": false,
+                  "type": "String",
+                  "cardinality": "Single"
+                }
+              ]
+            },
+            {
+              "name": "nodeId",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": true,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": true,
+              "type": "UUID",
+              "cardinality": "Single",
+              "subfields": []
+            },
+            {
+              "name": "nodeName",
+              "example": "Hospital GPU Cluster",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": false,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "String",
+              "cardinality": "Single",
+              "subfields": []
+            },
+            {
+              "name": "nodeType",
+              "example": "TRAINING_NODE",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": false,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "String",
+              "cardinality": "Single",
+              "subfields": []
+            },
+            {
+              "name": "organizationId",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": true,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "UUID",
+              "cardinality": "Single",
+              "subfields": []
+            },
+            {
+              "name": "runtimeProfile",
+              "optional": false,
+              "showAttributes": true,
+              "technicalAttribute": false,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "Custom",
+              "cardinality": "Single",
+              "subfields": [
+                {
+                  "name": "os",
+                  "example": "Ubuntu 24.04",
+                  "optional": false,
+                  "showAttributes": false,
+                  "technicalAttribute": false,
+                  "query": false,
+                  "generated": false,
+                  "edited": false,
+                  "idAttribute": false,
+                  "type": "String",
+                  "cardinality": "Single"
+                }
+              ]
+            }
+          ],
+          "compact": true,
+          "context": "INTERNAL",
+          "createsAggregate": false,
+          "listElement": false,
+          "todoListElement": false
+        }
+      },
+      "5648b892-1769-4290-bfd8-6fda31326843": {
+        "meta": {
+          "type": "READMODEL",
+          "title": "Nodes",
+          "fields": [
+            {
+              "name": "hardwareProfile",
+              "optional": false,
+              "showAttributes": true,
+              "technicalAttribute": false,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "Custom",
+              "cardinality": "Single",
+              "subfields": [
+                {
+                  "name": "cpu",
+                  "example": "32-core",
+                  "optional": false,
+                  "showAttributes": false,
+                  "technicalAttribute": false,
+                  "query": false,
+                  "generated": false,
+                  "edited": false,
+                  "idAttribute": false,
+                  "type": "String",
+                  "cardinality": "Single"
+                }
+              ]
+            },
+            {
+              "name": "nodeId",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": true,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": true,
+              "type": "UUID",
+              "cardinality": "Single",
+              "subfields": []
+            },
+            {
+              "name": "nodeName",
+              "example": "Hospital GPU Cluster",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": false,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "String",
+              "cardinality": "Single",
+              "subfields": []
+            },
+            {
+              "name": "nodeType",
+              "example": "TRAINING_NODE",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": false,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "String",
+              "cardinality": "Single",
+              "subfields": []
+            },
+            {
+              "name": "organizationId",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": true,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "UUID",
+              "cardinality": "Single",
+              "subfields": []
+            },
+            {
+              "name": "runtimeProfile",
+              "optional": false,
+              "showAttributes": true,
+              "technicalAttribute": false,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "Custom",
+              "cardinality": "Single",
+              "subfields": [
+                {
+                  "name": "os",
+                  "example": "Ubuntu 24.04",
+                  "optional": false,
+                  "showAttributes": false,
+                  "technicalAttribute": false,
+                  "query": false,
+                  "generated": false,
+                  "edited": false,
+                  "idAttribute": false,
+                  "type": "String",
+                  "cardinality": "Single"
+                }
+              ]
+            },
+            {
+              "name": "status",
+              "example": "DRAFT",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": false,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "String",
+              "cardinality": "Single",
+              "subfields": []
+            }
+          ],
+          "compact": true,
+          "context": "INTERNAL",
+          "createsAggregate": false,
+          "listElement": true,
+          "todoListElement": false
+        }
+      },
+      "468589de-71b0-4cbd-ba96-3756bfb1d501": {
+        "meta": {
+          "type": "SLICE_BORDER",
+          "title": "Node Overview"
+        }
+      },
+      "294a32f8-c32d-4993-87c9-82e19bce9b20": {
+        "meta": {
+          "type": "SLICE_BORDER",
+          "title": "Verify Node"
+        }
+      },
+      "613adce8-1146-4fd1-85bd-d0745f71c53c": {
+        "meta": {
+          "type": "SCREEN",
+          "title": "Verify Node",
+          "sketched": false,
+          "fields": [
+            {
+              "name": "nodeId",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": true,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "String",
+              "cardinality": "Single",
+              "subfields": []
+            },
+            {
+              "name": "verifyNodeId",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": true,
+              "query": false,
+              "generated": true,
+              "edited": false,
+              "idAttribute": true,
+              "type": "UUID",
+              "cardinality": "Single",
+              "subfields": []
+            },
+            {
+              "name": "status",
+              "example": "VERIFIED",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": false,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "String",
+              "cardinality": "Single",
+              "subfields": []
+            }
+          ],
+          "compact": true,
+          "context": "INTERNAL",
+          "createsAggregate": false,
+          "listElement": false,
+          "todoListElement": false
+        }
+      },
+      "cf308497-5959-4d0d-bfb2-2f6f8c23b1a0": {
+        "meta": {
+          "type": "COMMAND",
+          "title": "Verify Node",
+          "fields": [
+            {
+              "name": "nodeId",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": true,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "String",
+              "cardinality": "Single",
+              "subfields": []
+            },
+            {
+              "name": "verifyNodeId",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": true,
+              "query": false,
+              "generated": true,
+              "edited": false,
+              "idAttribute": true,
+              "type": "UUID",
+              "cardinality": "Single",
+              "subfields": []
+            },
+            {
+              "name": "status",
+              "example": "VERIFIED",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": false,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "String",
+              "cardinality": "Single",
+              "subfields": []
+            }
+          ],
+          "compact": true,
+          "context": "INTERNAL",
+          "createsAggregate": false,
+          "listElement": false,
+          "todoListElement": false
+        }
+      },
+      "1f922d65-a85d-4579-a736-a53bca644fa2": {
+        "meta": {
+          "type": "EVENT",
+          "title": "Node Verified",
+          "context": "INTERNAL",
+          "fields": [
+            {
+              "name": "nodeId",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": true,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "String",
+              "cardinality": "Single",
+              "subfields": []
+            },
+            {
+              "name": "verifyNodeId",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": true,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": true,
+              "type": "UUID",
+              "cardinality": "Single",
+              "subfields": []
+            },
+            {
+              "name": "status",
+              "example": "VERIFIED",
+              "optional": false,
+              "showAttributes": false,
+              "technicalAttribute": false,
+              "query": false,
+              "generated": false,
+              "edited": false,
+              "idAttribute": false,
+              "type": "String",
+              "cardinality": "Single",
+              "subfields": []
+            }
+          ],
+          "compact": true,
+          "createsAggregate": false,
+          "listElement": false,
+          "todoListElement": false
+        }
+      }
+    }
+  },
+  "images": {
+    "80e46e72-b63e-4a16-8889-d8adfb053c26": {}
+  },
+  "nodeSnapshots": {
+    "80e46e72-b63e-4a16-8889-d8adfb053c26": {}
+  }
+}
